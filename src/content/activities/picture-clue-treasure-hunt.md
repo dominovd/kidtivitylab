@@ -50,6 +50,12 @@ faqs:
   - question: "What makes a good treasure?"
     answer: "It matters less than the hunt itself. A favorite snack, a small toy, stickers, or party favor bags all work — for groups, one shared treasure box prevents comparison tears."
 last_updated: "2026-08-11"
+source_video:
+  youtube_id: "rE1zHC4UW0k"
+  title: "Picture Clue Treasure Hunt: Easy Indoor Game for Kids 3–9"
+  channel: "Kidtivity Lab"
+  upload_date: "2026-11-13"
+  start_seconds: 0
 ---
 
 1. **Plan the trail.** Pick 5–8 hiding spots forming a route through the home.

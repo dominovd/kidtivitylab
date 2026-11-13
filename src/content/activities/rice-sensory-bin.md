@@ -50,13 +50,13 @@ faqs:
     answer: "Use it only when your child is past frequent mouthing and can play with an adult close by. If materials still go into the mouth, wait or choose a taste-safe activity appropriate for your child's age and eating skills."
   - question: "How do I store a rice bin between sessions?"
     answer: "Store clean, completely dry rice in a labeled sealed container away from food. Discard it if it becomes wet, dirty, or mixed with anything that could spoil."
-source_video:
-  youtube_id: "BcDuq8-YiwM"
-  title: "40 Easy DIY Toddler Activities for Busy Parents"
-  channel: "Lily b Coco"
-  upload_date: "2022-06-15"
-  start_seconds: 467
 last_updated: "2026-09-28"
+source_video:
+  youtube_id: "C5tVAU6lfXo"
+  title: "Rice Sensory Bin for Toddlers: Easy Setup and Play Ideas"
+  channel: "Kidtivity Lab"
+  upload_date: "2026-11-13"
+  start_seconds: 0
 ---
 
 1. **Set the scene.** Sheet on the floor, bin on the sheet, rice in the bin.

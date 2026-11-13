@@ -51,6 +51,12 @@ faqs:
   - question: "How do I keep sponge painting from getting messy?"
     answer: "Use a thin paint layer on a plate, tape the paper down, and add an apron or old shirt. Press the sponge once, then lift it straight up before dipping again."
 last_updated: "2026-09-28"
+source_video:
+  youtube_id: "TI1eNq9xQ78"
+  title: "Sponge Christmas Tree Craft for Toddlers and Preschoolers"
+  channel: "Kidtivity Lab"
+  upload_date: "2026-11-13"
+  start_seconds: 0
 ---
 
 1. **Cut the stamps.** Slice a sponge into chunky triangles, one per paint color.

@@ -63,6 +63,7 @@ const videoSchema = a.source_video
       thumbnailUrl: `https://i.ytimg.com/vi/${a.source_video.youtube_id}/hqdefault.jpg`,
       uploadDate: a.source_video.upload_date,
       embedUrl: `https://www.youtube-nocookie.com/embed/${a.source_video.youtube_id}?start=${a.source_video.start_seconds}`,
+      contentUrl: `https://www.youtube.com/watch?v=${a.source_video.youtube_id}`,
     }
   : null;
 
@@ -162,10 +163,17 @@ const pageSchema = videoSchema ? [howToSchema, videoSchema] : [howToSchema];
                 title={a.source_video.title}
                 start={a.source_video.start_seconds}
               />
-              <p class="muted video-credit">
-                Video: “{a.source_video.title}” by {a.source_video.channel} on YouTube
-                {a.source_video.start_seconds > 0 && ' — cued to the moment this activity is shown'}.
-              </p>
+              {a.source_video.channel === 'Kidtivity Lab' ? (
+                <p class="muted video-credit">
+                  Our own video. More quick activity demos on the
+                  <a href="https://www.youtube.com/@KidtivityLab" target="_blank" rel="noopener">Kidtivity Lab YouTube channel</a>.
+                </p>
+              ) : (
+                <p class="muted video-credit">
+                  Video: “{a.source_video.title}” by {a.source_video.channel} on YouTube
+                  {a.source_video.start_seconds > 0 && ' — cued to the moment this activity is shown'}.
+                </p>
+              )}
             </section>
           )}
         </div>

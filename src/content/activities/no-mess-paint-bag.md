@@ -50,13 +50,13 @@ faqs:
     answer: "It can work from the sitting or supervised tummy-time stage if the bag is securely fixed and the child is watched closely. Older toddlers can use the same setup to draw lines and simple shapes."
   - question: "Can I keep the picture afterwards?"
     answer: "Yes. An adult can cut the bag open over a protected surface, lift out the paper, and leave it flat to dry. This final step can be messy, so do it away from the child."
-source_video:
-  youtube_id: "7e7QzOVKl-Y"
-  title: "10 Simple Sensory Activities for Babies"
-  channel: "The Hidden Gem"
-  upload_date: "2018-02-22"
-  start_seconds: 31
 last_updated: "2026-09-28"
+source_video:
+  youtube_id: "IdwoybF4zb8"
+  title: "No-Mess Paint Bag: Mess-Free Painting for Babies and Toddlers"
+  channel: "Kidtivity Lab"
+  upload_date: "2026-11-13"
+  start_seconds: 0
 ---
 
 1. **Load the bag.** Slide the paper in flat, then add blobs of 2–3 paint colors, spaced apart.

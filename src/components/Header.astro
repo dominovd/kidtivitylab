@@ -34,6 +34,12 @@ const nav = [
             )}
           </li>
         ))}
+        <li>
+          <a href="https://www.youtube.com/@KidtivityLab" class="yt-link" target="_blank" rel="noopener" aria-label="Kidtivity Lab on YouTube">
+            <svg width="26" height="18" viewBox="0 0 26 18" aria-hidden="true"><rect width="26" height="18" rx="5" fill="#e62117"/><path d="M10.5 5v8l7-4z" fill="#fff"/></svg>
+            <span class="yt-label">YouTube</span>
+          </a>
+        </li>
         <li><a href="/#finder" class="btn btn-outline surprise" data-surprise>Surprise me ✨</a></li>
       </ul>
     </nav>
@@ -85,7 +91,7 @@ const nav = [
   .nav-list a { white-space: nowrap; }
   .logo { white-space: nowrap; flex-shrink: 0; }
   .nav-list a:not(.btn):hover { color: var(--accent); }
-  @media (max-width: 1400px) {
+  @media (max-width: 1460px) {
     .nav-list { gap: 1.1rem; }
   }
   .nav-list a.nav-highlight {
@@ -126,7 +132,7 @@ const nav = [
     cursor: pointer;
   }
   /* the menu (Learning Games pill + Blog) needs ~1300px in one row; below that it folds */
-  @media (max-width: 1300px) {
+  @media (max-width: 1360px) {
     .menu-btn { display: inline-flex; align-items: center; justify-content: center; }
     .nav-list {
       display: none;
@@ -144,6 +150,11 @@ const nav = [
     .nav-list li a { display: block; padding: 0.75rem 0.5rem; }
     .nav-list li a.nav-highlight { display: flex; justify-content: space-between; margin: 0.25rem 0; padding: 0.75rem 0.9rem; border-radius: var(--radius-sm); }
     .nav-list.open { display: flex; }
+  }
+  .nav-list a.yt-link { display: inline-flex; align-items: center; gap: 0.45rem; }
+  .nav-list a.yt-link svg { flex-shrink: 0; }
+  @media (min-width: 1361px) {
+    .yt-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   }
 </style>
 

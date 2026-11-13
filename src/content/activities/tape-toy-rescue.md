@@ -50,13 +50,13 @@ faqs:
     answer: "It can work once a toddler deliberately grasps and pulls, often sometime after the first birthday. Begin with a large lifted tab and one easy toy; add firmer tape or sorting later."
   - question: "Will painter's tape damage walls or furniture?"
     answer: "Low-tack painter's tape is usually easier to remove than packing tape, but no tape is safe for every finish. Test a hidden spot first and avoid fresh paint, delicate wallpaper, and flaking surfaces."
-source_video:
-  youtube_id: "BcDuq8-YiwM"
-  title: "40 Easy DIY Toddler Activities for Busy Parents"
-  channel: "Lily b Coco"
-  upload_date: "2022-06-15"
-  start_seconds: 384
 last_updated: "2026-09-28"
+source_video:
+  youtube_id: "8LXe19-dlls"
+  title: "Tape Toy Rescue: Easy Toddler Activity at Home (Ages 1–3)"
+  channel: "Kidtivity Lab"
+  upload_date: "2026-11-13"
+  start_seconds: 0
 ---
 
 1. **Choose the rescue zone.** A clear stretch of wall, the high chair tray, or a plastic tray — anywhere tape sticks and your child can stand or sit comfortably.
