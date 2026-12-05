@@ -494,5 +494,33 @@
       "Keep the 12 games, their order, links, images, table, sources and facts. Reword the intro, section headings and FAQ questions to reach the keyword targets.",
       "Do not use the em dash or en dash as punctuation."
     ]
+  },
+  "home": {
+    "kind": "json",
+    "file": "src/data/home.json",
+    "keyword": "fun activities for kids at home",
+    "variants": [
+      "fun activities for kids",
+      "activities for kids at home",
+      "things to do with kids at home",
+      "activities to do with kids",
+      "kids activities by age"
+    ],
+    "fixed": {
+      "metaTitle": "Fun Activities for Kids at Home: {count} Ideas by Age — Kidtivity Lab",
+      "h1": "Fun Activities for Kids at Home"
+    },
+    "targets": "exact keyword 3-4 times in total across sub, intros and FAQ (plus h1 and metaTitle); 'fun activities for kids' 2-3 more, 'things to do with kids at home' 2, 'activities to do with kids' 1-2, 'by age' 1-2; keyword or variant in ageHeading, situationsHeading, popularHeading, faqHeading; 3-4 of 6 FAQ questions with keyword or variant",
+    "context": "AGE HUBS (slug: title, count, typical activities):\nbaby: Babies (under 1), 2 activities, e.g. Laundry Basket Pull, No-Mess Paint Bag (page not generated, fewer than 3)\n1-year-olds: 1 Year Olds, 23 activities, e.g. Laundry Basket Pull, No-Mess Paint Bag, Photo Flap Book, Bottle Cap Twist Station\n2-year-olds: 2 Year Olds, 43 activities, e.g. Figurine Book Match, Tape Toy Rescue, Muffin Tin Color Sort, Snowman Bottle Fill\n3-year-olds: 3 Year Olds, 60 activities, e.g. Fall Flower Arranging, I Spy: Colors Edition, Painter's Tape Road, Pipe Cleaner Fishing\n4-year-olds: 4 Year Olds, 65 activities, e.g. Animal Walk Race, Glitter Calm-Down Bottle, Follow the Leader, Mystery Stocking\n5-year-olds: 5 Year Olds, 62 activities, e.g. Animal Yoga, Hot and Cold Hide-and-Find, Musical Cushions, Rhyme Match Basket\n6-7-year-olds: 6-7 Year Olds, 49 activities, e.g. Animal Mashup, Five Things, Four Corners, Hum That Tune\n8-10-year-olds: 8-10 Year Olds, 32 activities, e.g. License Plate Alphabet Hunt, Charades for Kids, Story Chain, Animal Mashup\n\nSITUATION PAGES: indoor, outdoor, rainy day, road trip, sick day, quiet time, birthday party (links rendered by the template).\nPOPULAR CARDS (rendered by the template): Tape Toy Rescue, Freeze Dance, Rice Sensory Bin, Picture Clue Treasure Hunt, Sleeping Lions, No-Mess Paint Bag, Five Things, Blanket Fort Reading Den.\nOther pages to link in FAQ answers as plain text only (no URLs): learning games for ages 5 to 8 (no ads), free printables, the activity finder at the top of the home page.",
+    "tasks": [
+      "Return ONE JSON object with exactly the same keys as the current file (no new keys, no comments, no code fences). Plain strings, {count} allowed in metaTitle, metaDescription, sub and ageIntro.",
+      "Set metaTitle and h1 exactly as given in 'fixed'. metaDescription 140-155 characters with the keyword once.",
+      "tagline: keep 'Simple ideas. Big moments.'",
+      "sub: 1-2 sentences under the H1, with 'things to do with kids' and the ages 1 to 10, pointing to the finder below. No em dash.",
+      "ages: one sentence per slug (max 110 characters) saying what that age enjoys, naming 1-2 activities from that age's list. Leave 'baby' as an empty string.",
+      "Headings: ageHeading (for example 'Fun activities for kids by age'), situationsHeading (things to do with kids for the kind of day), popularHeading, faqHeading. Kickers short (2-4 words).",
+      "faqs: 6 questions phrased like searches, answers 2-4 sentences. Cover: what are fun activities for kids at home; what to do with kids with no prep or supplies; activities for kids by age (how ages are matched); rainy day or indoor ideas; screen-free ideas; whether everything is free (yes, no account; learning games for ages 5 to 8 have no ads). Facts only from FACTS and CONTEXT.",
+      "Do not use the em dash or en dash as punctuation anywhere (ranges as '1 to 10')."
+    ]
   }
 }

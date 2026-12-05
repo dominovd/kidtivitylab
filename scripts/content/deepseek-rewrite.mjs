@@ -69,8 +69,11 @@ const count = (text, phrase) => {
   return n;
 };
 /** Visible text of a draft: string values for TS, everything except YAML keys and URLs for Markdown. */
+const jsonStrings = (o) => (typeof o === 'string' ? [o] : o && typeof o === 'object' ? Object.values(o).flatMap(jsonStrings) : []);
 const visible = (s, kind) =>
-  kind === 'editorial'
+  kind === 'json'
+    ? (() => { try { return jsonStrings(JSON.parse(s.slice(s.indexOf('{')))).join(' '); } catch { return s; } })()
+    : kind === 'editorial'
     ? [...s.matchAll(/(['"`])((?:\\.|(?!\1).)*)\1/g)].map((m) => m[2]).filter((x) => !/^[a-z0-9-]+$/.test(x) && !x.startsWith('/') && !x.startsWith('http')).join(' ')
     : s.replace(/^\s*[a-z_]+:\s*/gm, ' ').replace(/\]\([^)]*\)/g, ']').replace(/https?:\S+/g, ' ');
 
@@ -100,6 +103,7 @@ for (const [id, b] of Object.entries(briefs)) {
     file = b.file;
     current = read(file);
   }
+  if (b.context) current = `${b.context}\n\nCURRENT FILE ${file}:\n${current}`;
   const m = measure[id]?.rows?.[0];
   const user = `PAGE: ${id} (${b.kind}), source ${file}${b.kind === 'editorial' ? ` -> ${b.const}['${b.key}']` : ''}
 KEYWORD: "${b.keyword}"
@@ -131,11 +135,17 @@ ${current}`;
   }
   const data = await res.json();
   let text = (data.choices?.[0]?.message?.content ?? '').replace(/^```[a-z]*\n/, '').replace(/\n```\s*$/, '').trim() + '\n';
-  const ext = b.kind === 'editorial' ? 'ts' : 'md';
+  const ext = b.kind === 'editorial' ? 'ts' : b.kind === 'json' ? 'json' : 'md';
   writeFileSync(path.join(root, 'content-drafts/rewrite', `${id}.${ext}`), text);
 
   const before = visible(current, b.kind), after = visible(text, b.kind);
   const warn = [];
+  if (b.kind === 'json') {
+    try {
+      const a = Object.keys(JSON.parse(read(file))).sort().join(','), z = Object.keys(JSON.parse(text)).sort().join(',');
+      if (a !== z) warn.push('JSON keys differ from the current file');
+    } catch (e) { warn.push(`invalid JSON: ${e.message}`); }
+  }
   if (/[—–]/.test(after)) warn.push(`dashes x${(after.match(/[—–]/g) || []).length}`);
   if (b.allowed) {
     for (const mm of text.matchAll(/activityIds?:\s*(\[[^\]]*\]|'[^']*')/g))

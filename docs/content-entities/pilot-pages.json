@@ -2,10 +2,22 @@
   "_note": "Pilot of 10 pages, 2026-12-05. Keywords: GSC (sc 90 days, kidtivitylab.com) + Semrush US volume/KD. Competitors: Semrush top 10 for the primary keyword minus forums, social, video, stores.",
   "pages": [
     {
-      "id": "age-6-7", "url": "https://kidtivitylab.com/age/6-7-year-olds/", "source": "src/lib/editorial.ts AGE_EDITORIAL['6-7-year-olds'] + src/pages/age/[age]/index.astro",
+      "id": "age-6-7",
+      "url": "https://kidtivitylab.com/age/6-7-year-olds/",
+      "source": "src/lib/editorial.ts AGE_EDITORIAL['6-7-year-olds'] + src/pages/age/[age]/index.astro",
       "keyword": "activities for 6 year olds",
-      "variants": ["activities for 7 year olds", "activities for 6 7 year olds", "games for 6 year olds", "things to do with a 6 year old", "6 year old"],
-      "volume": {"activities for 6 year olds": 720, "activities for 7 year olds": 260, "games for 6 year olds": 2400},
+      "variants": [
+        "activities for 7 year olds",
+        "activities for 6 7 year olds",
+        "games for 6 year olds",
+        "things to do with a 6 year old",
+        "6 year old"
+      ],
+      "volume": {
+        "activities for 6 year olds": 720,
+        "activities for 7 year olds": 260,
+        "games for 6 year olds": 2400
+      },
       "gsc": "2300 impr, pos 11.2; top query 'fun activities for 6 7 year olds' 90 impr pos 10.4",
       "competitors": [
         "https://home.oxfordowl.co.uk/kids-activities/learning-activities-age-6-7/",
@@ -16,10 +28,22 @@
       ]
     },
     {
-      "id": "age-8-10", "url": "https://kidtivitylab.com/age/8-10-year-olds/", "source": "src/lib/editorial.ts AGE_EDITORIAL['8-10-year-olds']",
+      "id": "age-8-10",
+      "url": "https://kidtivitylab.com/age/8-10-year-olds/",
+      "source": "src/lib/editorial.ts AGE_EDITORIAL['8-10-year-olds']",
       "keyword": "activities for 10 year olds",
-      "variants": ["activities for 8 year olds", "activities for 9 year olds", "activities for 8 10 year olds", "things to do with a 10 year old", "10 year old"],
-      "volume": {"activities for 10 year olds": 390, "activities for 8 year olds": 210, "activities for 9 year olds": 210},
+      "variants": [
+        "activities for 8 year olds",
+        "activities for 9 year olds",
+        "activities for 8 10 year olds",
+        "things to do with a 10 year old",
+        "10 year old"
+      ],
+      "volume": {
+        "activities for 10 year olds": 390,
+        "activities for 8 year olds": 210,
+        "activities for 9 year olds": 210
+      },
       "gsc": "2144 impr, pos 10.9",
       "competitors": [
         "https://www.care.com/c/en-ca/101-exciting-things-to-do-with-kids-ages-9%E2%88%9212/",
@@ -29,10 +53,20 @@
       ]
     },
     {
-      "id": "age-4", "url": "https://kidtivitylab.com/age/4-year-olds/", "source": "src/lib/editorial.ts AGE_EDITORIAL['4-year-olds']",
+      "id": "age-4",
+      "url": "https://kidtivitylab.com/age/4-year-olds/",
+      "source": "src/lib/editorial.ts AGE_EDITORIAL['4-year-olds']",
       "keyword": "activities for 4 year olds",
-      "variants": ["4 year old activities", "things to do with a 4 year old", "preschool activities", "4 year old"],
-      "volume": {"activities for 4 year olds": 1900, "4 year old activities": 260},
+      "variants": [
+        "4 year old activities",
+        "things to do with a 4 year old",
+        "preschool activities",
+        "4 year old"
+      ],
+      "volume": {
+        "activities for 4 year olds": 1900,
+        "4 year old activities": 260
+      },
       "gsc": "323 impr, pos 28.6 (main query pos ~50)",
       "competitors": [
         "https://littlepartners.com/blogs/news/activities-for-4-year-olds",
@@ -43,10 +77,20 @@
       ]
     },
     {
-      "id": "quiet-time", "url": "https://kidtivitylab.com/situations/quiet-time/", "source": "src/lib/editorial.ts SITUATION_EDITORIAL['quiet-time']",
+      "id": "quiet-time",
+      "url": "https://kidtivitylab.com/situations/quiet-time/",
+      "source": "src/lib/editorial.ts SITUATION_EDITORIAL['quiet-time']",
       "keyword": "quiet time activities",
-      "variants": ["quiet activities for kids", "quiet time activities for kids", "quiet time activities for preschoolers", "quiet time"],
-      "volume": {"quiet time activities": 170, "quiet activities for kids": 210},
+      "variants": [
+        "quiet activities for kids",
+        "quiet time activities for kids",
+        "quiet time activities for preschoolers",
+        "quiet time"
+      ],
+      "volume": {
+        "quiet time activities": 170,
+        "quiet activities for kids": 210
+      },
       "gsc": "400 impr, pos 23.5 (main query pos ~70)",
       "competitors": [
         "https://themomhour.com/quiet-time-tips-for-kids/",
@@ -58,10 +102,20 @@
       ]
     },
     {
-      "id": "active-games", "url": "https://kidtivitylab.com/themes/active-games/", "source": "src/lib/editorial.ts THEME_EDITORIAL['active-games']",
+      "id": "active-games",
+      "url": "https://kidtivitylab.com/themes/active-games/",
+      "source": "src/lib/editorial.ts THEME_EDITORIAL['active-games']",
       "keyword": "active games for kids",
-      "variants": ["active games", "indoor active games", "active play", "physical activities for kids"],
-      "volume": {"active games for kids": 260, "active games": 4400},
+      "variants": [
+        "active games",
+        "indoor active games",
+        "active play",
+        "physical activities for kids"
+      ],
+      "volume": {
+        "active games for kids": 260,
+        "active games": 4400
+      },
       "gsc": "339 impr, pos 17.3; 'active games' 151 impr pos 12.8",
       "competitors": [
         "https://activeforlife.com/50-indoor-physical-activities-for-kids/",
@@ -73,10 +127,23 @@
       ]
     },
     {
-      "id": "blanket-fort", "url": "https://kidtivitylab.com/activities/blanket-fort-reading-den/", "source": "src/content/activities/blanket-fort-reading-den.md",
+      "id": "blanket-fort",
+      "url": "https://kidtivitylab.com/activities/blanket-fort-reading-den/",
+      "source": "src/content/activities/blanket-fort-reading-den.md",
       "keyword": "blanket fort",
-      "variants": ["how to make a blanket fort", "blanket fort ideas", "reading fort", "reading nook", "fort"],
-      "volume": {"blanket fort": 3600, "how to make a blanket fort": 390, "blanket fort ideas": 590, "reading fort": 30},
+      "variants": [
+        "how to make a blanket fort",
+        "blanket fort ideas",
+        "reading fort",
+        "reading nook",
+        "fort"
+      ],
+      "volume": {
+        "blanket fort": 3600,
+        "how to make a blanket fort": 390,
+        "blanket fort ideas": 590,
+        "reading fort": 30
+      },
       "gsc": "658 impr, pos 8.7 ('den made from blankets' 92, 'reading forts' 37)",
       "competitors": [
         "https://creativecollectivema.com/10-epic-blanket-forts-and-how-to-build-one-of-your-own/",
@@ -88,10 +155,21 @@
       ]
     },
     {
-      "id": "hide-and-seek", "url": "https://kidtivitylab.com/activities/hide-and-seek/", "source": "src/content/activities/hide-and-seek.md",
+      "id": "hide-and-seek",
+      "url": "https://kidtivitylab.com/activities/hide-and-seek/",
+      "source": "src/content/activities/hide-and-seek.md",
       "keyword": "hide and seek",
-      "variants": ["how to play hide and seek", "hide and seek rules", "hide and seek for kids", "hide and go seek"],
-      "volume": {"hide and seek": 33100, "how to play hide and seek": 320, "hide and seek rules": 260},
+      "variants": [
+        "how to play hide and seek",
+        "hide and seek rules",
+        "hide and seek for kids",
+        "hide and go seek"
+      ],
+      "volume": {
+        "hide and seek": 33100,
+        "how to play hide and seek": 320,
+        "hide and seek rules": 260
+      },
       "gsc": "582 impr, pos 10.6",
       "competitors": [
         "https://www.wikihow.com/Play-Hide-and-Go-Seek",
@@ -103,10 +181,21 @@
       ]
     },
     {
-      "id": "freeze-dance", "url": "https://kidtivitylab.com/activities/freeze-dance/", "source": "src/content/activities/freeze-dance.md",
+      "id": "freeze-dance",
+      "url": "https://kidtivitylab.com/activities/freeze-dance/",
+      "source": "src/content/activities/freeze-dance.md",
       "keyword": "freeze dance",
-      "variants": ["freeze dance game", "how to play freeze dance", "freeze dance for kids", "freeze dance poses"],
-      "volume": {"freeze dance": 18100, "freeze dance game": 880, "freeze dance poses": 30},
+      "variants": [
+        "freeze dance game",
+        "how to play freeze dance",
+        "freeze dance for kids",
+        "freeze dance poses"
+      ],
+      "volume": {
+        "freeze dance": 18100,
+        "freeze dance game": 880,
+        "freeze dance poses": 30
+      },
       "gsc": "473 impr, pos 9.5 ('freeze dance poses' 85 impr pos 14.9)",
       "competitors": [
         "https://www.playworks.org/game-library/dance-freeze/",
@@ -117,10 +206,20 @@
       ]
     },
     {
-      "id": "balloon-keep-up", "url": "https://kidtivitylab.com/activities/balloon-keep-up/", "source": "src/content/activities/balloon-keep-up.md",
+      "id": "balloon-keep-up",
+      "url": "https://kidtivitylab.com/activities/balloon-keep-up/",
+      "source": "src/content/activities/balloon-keep-up.md",
       "keyword": "balloon keep up",
-      "variants": ["balloon keep up game", "balloon games for kids", "keep the balloon up", "balloon game"],
-      "volume": {"balloon keep up": 20, "balloon games for kids": 140},
+      "variants": [
+        "balloon keep up game",
+        "balloon games for kids",
+        "keep the balloon up",
+        "balloon game"
+      ],
+      "volume": {
+        "balloon keep up": 20,
+        "balloon games for kids": 140
+      },
       "gsc": "384 impr, pos 7.0",
       "competitors": [
         "https://brisbanekids.com.au/10-best-balloon-games-kids/",
@@ -132,15 +231,57 @@
       ]
     },
     {
-      "id": "blog-games-4", "url": "https://kidtivitylab.com/blog/innovative-fun-learning-games-for-4-year-olds/", "source": "src/content/blog/innovative-fun-learning-games-for-4-year-olds.md",
+      "id": "blog-games-4",
+      "url": "https://kidtivitylab.com/blog/innovative-fun-learning-games-for-4-year-olds/",
+      "source": "src/content/blog/innovative-fun-learning-games-for-4-year-olds.md",
       "keyword": "games for 4 year olds",
-      "variants": ["learning games for 4 year olds", "4 year old games", "educational games for 4 year olds", "games for 4 year old"],
-      "volume": {"games for 4 year olds": 2900, "learning games for 4 year olds": 720, "4 year old games": 590, "educational games for 4 year olds": 590},
+      "variants": [
+        "learning games for 4 year olds",
+        "4 year old games",
+        "educational games for 4 year olds",
+        "games for 4 year old"
+      ],
+      "volume": {
+        "games for 4 year olds": 2900,
+        "learning games for 4 year olds": 720,
+        "4 year old games": 590,
+        "educational games for 4 year olds": 590
+      },
       "gsc": "876 impr, pos 22.4 ('age 4 games' 11, '4 year old games' 9, '4 year old girl games' 8)",
       "competitors": [
         "https://www.thefamilygamers.com/top-games-4-years/",
         "https://uwcf.org/15-games-to-play-at-home-with-kids-ages-3-5/",
         "https://keiki.app/learning-games-for-kids/4yo"
+      ]
+    },
+    {
+      "id": "home",
+      "url": "https://kidtivitylab.com/",
+      "source": "src/data/home.json + src/pages/index.astro",
+      "keyword": "fun activities for kids at home",
+      "variants": [
+        "fun activities for kids",
+        "activities for kids at home",
+        "things to do with kids at home",
+        "activities to do with kids",
+        "kids activities by age"
+      ],
+      "volume": {
+        "fun activities for kids": 4400,
+        "activities to do with kids": 1000,
+        "things to do with kids at home": 390,
+        "fun activities for kids at home": 320,
+        "activities for kids at home": 320
+      },
+      "gsc": "55 impr in 90 days, brand only (kidtivity), 'kids activity generator' 2 impr",
+      "competitors": [
+        "https://withheidijoy.com/blog/50-ideas-to-do-with-kids",
+        "https://technosapiens.substack.com/p/102-screen-free-activities-for-kids",
+        "https://helpclubformoms.com/99-activities-to-do-at-home-with-your-kids/",
+        "https://www.happystartsathome.com/24-activities-you-can-do-with-your-kids/",
+        "https://familyeguide.com/boredom-busters-110-fun-at-home-activities-for-families-kids-2/",
+        "https://indyschild.com/70-things-to-do-with-kids-now-that-were-all-stuck-at-home/",
+        "https://ecec.ucmerced.edu/activities"
       ]
     }
   ]

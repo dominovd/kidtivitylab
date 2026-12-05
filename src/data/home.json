@@ -1,0 +1,29 @@
+{
+  "metaTitle": "Kidtivity Lab — Fun Activities & Games for Kids by Age",
+  "metaDescription": "Find something fun to do together. Pick your child’s age and a few details — get a practical activity you can start right now. Ages 1–10, most need zero prep.",
+  "tagline": "Simple ideas. Big moments.",
+  "h1": "Find something fun to do together",
+  "sub": "Choose your child’s age and a few details. Get an activity you can start right now.",
+  "ageKicker": "Pick an age",
+  "ageHeading": "Activities by age",
+  "ageIntro": "Every idea is tagged with the ages it suits.",
+  "ages": {
+    "baby": "",
+    "1-year-olds": "",
+    "2-year-olds": "",
+    "3-year-olds": "",
+    "4-year-olds": "",
+    "5-year-olds": "",
+    "6-7-year-olds": "",
+    "8-10-year-olds": ""
+  },
+  "situationsKicker": "Start with the moment",
+  "situationsHeading": "Browse by what today looks like",
+  "situationsIntro": "Ideas for rainy afternoons, restless energy, quiet time, and everything in between.",
+  "popularKicker": "Parent favorites",
+  "popularHeading": "Popular activities to start with",
+  "popularIntro": "A few reliable hits across ages — tap any card for the full step-by-step.",
+  "faqKicker": "Good to know",
+  "faqHeading": "Frequently asked questions",
+  "faqs": []
+}

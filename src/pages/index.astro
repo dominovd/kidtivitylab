@@ -4,8 +4,9 @@ import Finder from '../components/Finder.astro';
 import EmailCapture from '../components/EmailCapture.astro';
 import SituationIcon from '../components/SituationIcon.astro';
 import ActivityCard from '../components/ActivityCard.astro';
-import { SITUATIONS } from '../lib/taxonomy';
-import { allActivities, toActivity } from '../lib/activities';
+import { SITUATIONS, AGE_GROUPS, matchesAge } from '../lib/taxonomy';
+import { allActivities, toActivity, MIN_ACTIVITIES_PER_PAGE } from '../lib/activities';
+import HOME from '../data/home.json';
 
 // Server-rendered picks so the homepage links directly into the activity library
 // (the Finder results grid is client-side and invisible to crawlers).
@@ -19,12 +20,17 @@ const FEATURED_IDS = [
   'five-things',
   'blanket-fort-reading-den',
 ];
-const byId = new Map((await allActivities()).map((e) => [e.id, toActivity(e)]));
+const all = (await allActivities()).map(toActivity);
+const byId = new Map(all.map((a) => [a.id, a]));
+const count = all.length;
+// Age hubs that exist (same thin-content guard as page generation).
+const ageLinks = AGE_GROUPS.map((g) => ({ ...g, n: all.filter((a) => matchesAge(a, g)).length }))
+  .filter((g) => g.n >= MIN_ACTIVITIES_PER_PAGE);
+const fill = (s: string) => s.replace('{count}', String(count));
 const featured = FEATURED_IDS.map((id) => byId.get(id)).filter(Boolean);
 
-const title = 'Kidtivity Lab — Fun Activities & Games for Kids by Age';
-const description =
-  'Find something fun to do together. Pick your child’s age and a few details — get a practical activity you can start right now. Ages 1–10, most need zero prep.';
+const title = fill(HOME.metaTitle);
+const description = fill(HOME.metaDescription);
 
 const schema = [
   {
@@ -41,6 +47,13 @@ const schema = [
     logo: 'https://kidtivitylab.com/images/brand/logo-mark.svg',
     sameAs: ['https://www.youtube.com/@KidtivityLab'],
   },
+  ...(HOME.faqs.length
+    ? [{
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: HOME.faqs.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
+      }]
+    : []),
 ];
 ---
 
@@ -48,11 +61,9 @@ const schema = [
   <div class="container home">
     <section class="hero">
       <div class="hero-copy">
-        <p class="tagline">Simple ideas. Big moments.</p>
-        <h1>Find something fun<br />to do together</h1>
-        <p class="muted sub">
-          Choose your child’s age and a few details. Get an activity you can start right now.
-        </p>
+        <p class="tagline">{HOME.tagline}</p>
+        <h1>{fill(HOME.h1)}</h1>
+        <p class="muted sub">{fill(HOME.sub)}</p>
         <div class="trust-row" aria-label="Why parents use Kidtivity Lab">
           <span><i aria-hidden="true">✓</i> No-prep ideas</span>
           <span><i aria-hidden="true">♡</i> Parent-friendly</span>
@@ -72,13 +83,32 @@ const schema = [
 
     <Finder />
 
+    <section class="section ages" aria-labelledby="ages-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">{HOME.ageKicker}</p>
+          <h2 id="ages-heading">{HOME.ageHeading}</h2>
+        </div>
+        <p class="muted">{fill(HOME.ageIntro)}</p>
+      </div>
+      <div class="age-grid">
+        {ageLinks.map((g) => (
+          <a class="age-card" href={`/age/${g.slug}/`}>
+            <strong>{g.title}</strong>
+            <span class="age-count">{g.n} activities</span>
+            {HOME.ages[g.slug as keyof typeof HOME.ages] && <span class="age-blurb">{HOME.ages[g.slug as keyof typeof HOME.ages]}</span>}
+          </a>
+        ))}
+      </div>
+    </section>
+
     <section class="section browse" aria-label="Browse by situation">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">Start with the moment</p>
-          <h2>Browse by what today looks like</h2>
+          <p class="eyebrow">{HOME.situationsKicker}</p>
+          <h2>{HOME.situationsHeading}</h2>
         </div>
-        <p class="muted">Ideas for rainy afternoons, restless energy, quiet time, and everything in between.</p>
+        <p class="muted">{HOME.situationsIntro}</p>
       </div>
       <div class="situation-grid">
         {SITUATIONS.map((s, index) => (
@@ -99,10 +129,10 @@ const schema = [
     <section class="section" aria-label="Popular activities">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">Parent favorites</p>
-          <h2>Popular activities to start with</h2>
+          <p class="eyebrow">{HOME.popularKicker}</p>
+          <h2>{HOME.popularHeading}</h2>
         </div>
-        <p class="muted">A few reliable hits across ages — tap any card for the full step-by-step.</p>
+        <p class="muted">{HOME.popularIntro}</p>
       </div>
       <div class="card-grid">
         {featured.map((a) => (
@@ -111,12 +141,45 @@ const schema = [
       </div>
     </section>
 
+    {HOME.faqs.length > 0 && (
+      <section class="section home-faq" aria-labelledby="home-faq-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">{HOME.faqKicker}</p>
+            <h2 id="home-faq-heading">{HOME.faqHeading}</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          {HOME.faqs.map((f) => (
+            <details>
+              <summary>{f.question}</summary>
+              <p>{f.answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+    )}
+
     <EmailCapture />
   </div>
 </Base>
 
 <style>
   .home { overflow: hidden; }
+  .age-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.85rem; }
+  .age-card {
+    display: flex; flex-direction: column; gap: 0.3rem; padding: 1rem 1.1rem; border-radius: 18px;
+    background: var(--surface); border: 1px solid var(--border); color: var(--text); text-decoration: none;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+  }
+  .age-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .age-card strong { font-family: var(--font-head); font-size: 1.15rem; }
+  .age-count { color: var(--accent); font-weight: 700; font-size: 0.9rem; }
+  .age-blurb { color: var(--text-soft); font-size: 0.93rem; line-height: 1.45; }
+  .faq-list { display: grid; gap: 0.6rem; max-width: 820px; }
+  .faq-list details { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 0.85rem 1.1rem; }
+  .faq-list summary { cursor: pointer; font-weight: 700; }
+  .faq-list p { margin: 0.6rem 0 0; color: var(--text-soft); }
   .hero {
     min-height: 430px;
     display: grid;
