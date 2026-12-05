@@ -62,8 +62,10 @@ function extract(html) {
     const all = [...h.matchAll(new RegExp(`<${tag}\\b[^>]*>([\\s\\S]*?)<\\/${tag}>`, 'gi'))].map((m) => m[1]);
     return all.sort((a, b) => b.length - a.length)[0];
   };
-  let main = pick('main') || pick('article') || (h.match(/<body[^>]*>([\s\S]*)<\/body>/i) || [])[1] || h;
-  main = main.replace(/<(header|nav|footer|aside)\b[\s\S]*?<\/\1>/gi, ' ');
+  const scoped = pick('main') || pick('article');
+  let main = scoped || (h.match(/<body[^>]*>([\s\S]*)<\/body>/i) || [])[1] || h;
+  // Inside <main>/<article> a <header> is the page head (H1, intro): keep it. Site chrome is stripped only from <body>.
+  main = main.replace(scoped ? /<(nav|aside)\b[\s\S]*?<\/\1>/gi : /<(header|nav|footer|aside)\b[\s\S]*?<\/\1>/gi, ' ');
   // cookie / newsletter / share boxes by class name
   main = main.replace(/<(div|section)\b[^>]*class="[^"]*(cookie|newsletter|subscribe|share|comment|related-posts|sidebar)[^"]*"[\s\S]*?<\/\1>/gi, ' ');
   const h1 = strip((html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || '');
@@ -113,6 +115,8 @@ function measure(html, kw, variants) {
     first120: count(first, kw),
     faq: `${e.faq.filter((q) => count(q, kw) || variants.some((v) => count(q, v))).length} of ${e.faq.length}`,
     variants: Object.fromEntries(variants.map((v) => [v, count(e.text, v)])),
+    headings: e.heads.slice(0, 60),
+    questions: e.faq.slice(0, 30),
   };
 }
 
