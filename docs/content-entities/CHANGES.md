@@ -22,3 +22,12 @@ age 6-7 1.4 / 3 / 3 из 6, age 8-10 1.2 / 2 / 4 из 6, age 4 1.9 / 4 / 4 из 
 Замер скрипта исправлен: <header> внутри <main> (H1 и интро страницы) больше не вырезается. Цифры конкурентов в measure.md от 05.12 сняты старой версией и могут быть занижены у сайтов с <header> внутри <article>.
 
 Базовая точка для оценки: GSC 05.09-04.12.2026 по 10 страницам в pilot-pages.json (поле gsc). Сравнить через 4-6 недель после деплоя.
+
+## 2026-12-05, главная
+
+Ключ: fun activities for kids at home (кластер: fun activities for kids 4 400, activities to do with kids 1 000, things to do with kids at home 390, fun activities for kids at home 320, activities for kids at home 320). «activities for kids» и «kids activities» в топе локальные (Yelp, афиши городов), «indoor activities for kids» оставлен за /situations/indoor/.
+
+Тексты в src/data/home.json (DeepSeek + правка): title и H1 с ключом, подзаголовок, блок «Fun activities for kids by age» (7 хабов с числом активностей), заголовки разделов, FAQ из 6 вопросов с разметкой FAQPage.
+Исправлено в черновике: ключи FAQ q/a вместо question/answer (шаблон бы не вывел), description 164 знака, «zero prep» заменено на проверенное «most take 10 minutes or less to set up» (72 из 76 активностей), подписи возрастов 3 и 6-7 не соответствовали активностям.
+
+Замер: было 442 слова, ключ 0, 0 заголовков; стало 871 слово, 4.6 на 1000, ключ в title и H1, 4 заголовка из 14 с ключом или вариантом, 2 в первых 120 словах. У конкурентов из топа точной фразы 0 на всех 7 страницах.

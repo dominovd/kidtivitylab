@@ -11,23 +11,93 @@
     "rows": [
       {
         "url": "https://kidtivitylab.com/age/6-7-year-olds/",
-        "words": 1446,
-        "exact": 0,
-        "per1000": 0,
-        "title": 0,
+        "words": 2088,
+        "exact": 3,
+        "per1000": 1.4,
+        "title": 1,
         "h1": 0,
-        "h1Text": "Activities for 6–7 Year Olds",
-        "heads": "1 of 55",
-        "headsExact": 0,
-        "first120": 0,
-        "faq": "0 of 2",
+        "h1Text": "Activities for 6 and 7 Year Olds",
+        "heads": "3 of 61",
+        "headsExact": 1,
+        "first120": 1,
+        "faq": "3 of 6",
         "variants": {
-          "activities for 7 year olds": 0,
-          "activities for 6 7 year olds": 1,
-          "games for 6 year olds": 0,
+          "activities for 7 year olds": 2,
+          "activities for 6 7 year olds": 0,
+          "games for 6 year olds": 2,
           "things to do with a 6 year old": 0,
-          "6 year old": 0
-        }
+          "6 year old": 1
+        },
+        "headings": [
+          "Games for 6-year-olds who like to run the show",
+          "Draw Your Own Board Game",
+          "Sidewalk Chalk Obstacle Course",
+          "Shadow Puppet Theater",
+          "All activities for 6 and 7-year-olds",
+          "Animal Mashup",
+          "Animal Walk Race",
+          "Balloon Keep-Up",
+          "Animal Yoga",
+          "Blanket Fort Reading Den",
+          "Broomstick Rescue Flight",
+          "Felt Button Snake",
+          "Glitter Calm-Down Bottle",
+          "Charades for Kids",
+          "Dress-Up Relay Race",
+          "Five Things",
+          "Fizzy Pumpkin Potions",
+          "Follow the Leader",
+          "Freeze Dance",
+          "Guess the Sound",
+          "Four Corners",
+          "Hum That Tune",
+          "Hot and Cold Hide-and-Find",
+          "Draw Your Own Board Game",
+          "Hide and Seek",
+          "Hopscotch Number Hop",
+          "License Plate Alphabet Hunt",
+          "Shape Jump",
+          "Musical Cushions",
+          "Mystery Stocking",
+          "Backyard Nature Scavenger Hunt",
+          "Name Puzzle",
+          "Nature Tape Frame",
+          "Pass the Parcel",
+          "Picture Clue Treasure Hunt",
+          "Picture Memory Match",
+          "Play Dough Spiders",
+          "Pumpkin Hammering",
+          "Rhyme or Not Hop",
+          "Rhyme Match Basket",
+          "Roll and Build Tower",
+          "Salt Tray Writing",
+          "Santa Says",
+          "Sidewalk Chalk Obstacle Course",
+          "Shadow Puppet Theater",
+          "Sleeping Lions",
+          "Sink or Float Predictions",
+          "Sock Snowball Toss",
+          "Sock Match and Sort",
+          "Sponge Paint Christmas Tree",
+          "Story Chain",
+          "Syllable Clap Names",
+          "Teddy Bear Check-Up",
+          "Walk This Way",
+          "Activities for 6-year-olds: give them a problem worth solving",
+          "Specify the goal, not the method",
+          "Make fairness discussable",
+          "Record improvement",
+          "Let them teach the game",
+          "Activities for 7-year-olds: common questions"
+        ],
+        "questions": [
+          "What are good activities for 6-year-olds?",
+          "What are some games for 6-year-olds that work indoors?",
+          "What things can I do with a 6-year-old on a rainy day?",
+          "How much active play do kids this age need?",
+          "How do I make an activity feel less babyish for a 7-year-old?",
+          "Should I correct the final result?"
+        ]
       },
       {
         "url": "https://home.oxfordowl.co.uk/kids-activities/learning-activities-age-6-7/",
@@ -47,7 +117,26 @@
           "games for 6 year olds": 0,
           "things to do with a 6 year old": 0,
           "6 year old": 0
-        }
+        },
+        "headings": [
+          "Games and activities",
+          "1. Tongue twisters and language games",
+          "2. Phonic games",
+          "Activity: Vowel sounds",
+          "Activity: Phonics guidance",
+          "3. Memory games",
+          "4. Listening games",
+          "5. Action games",
+          "6. Tactile games",
+          "7. Screen games",
+          "8. Car journey games",
+          "Video: Car journey games",
+          "9. Practical games",
+          "10. Reading together",
+          "11. Maths games",
+          "12. Cooking together"
+        ],
+        "questions": []
       },
       {
         "url": "https://technosapiens.substack.com/p/67-screen-free-activities-for-kids",
@@ -67,7 +156,19 @@
           "games for 6 year olds": 0,
           "things to do with a 6 year old": 0,
           "6 year old": 0
-        }
+        },
+        "headings": [
+          "What to do with kids when it's dark and cold this winter",
+          "Screen-free activities to get you through the winter",
+          "Activities to get outside",
+          "Activities that double as chores",
+          "Places to go (paid)",
+          "Places to go (free)",
+          "At-home activities (higher energy)",
+          "At-home activities (lower energy)",
+          "A quick survey"
+        ],
+        "questions": []
       },
       {
         "url": "https://www.waterford.org/resources/independent-activities-for-kids/",
@@ -87,7 +188,11 @@
           "games for 6 year olds": 0,
           "things to do with a 6 year old": 0,
           "6 year old": 0
-        }
+        },
+        "headings": [
+          "Share:"
+        ],
+        "questions": []
       },
       {
         "url": "https://www.seattlechildrens.org/health-safety/parenting/toys-and-play-6-to-8-year-olds/",
@@ -107,11 +212,27 @@
           "games for 6 year olds": 0,
           "things to do with a 6 year old": 0,
           "6 year old": 0
-        }
+        },
+        "headings": [
+          "6- to 8-Year-Olds",
+          "Toys and Activities",
+          "Active",
+          "Construction",
+          "Transportation",
+          "Make believe",
+          "Learning and games",
+          "Arts, crafts and music",
+          "Safety",
+          "Related Resources",
+          "Related Categories",
+          "Related Articles",
+          "Get More Tips Delivered to Your Inbox"
+        ],
+        "questions": []
       },
       {
         "url": "https://helpclubformoms.com/99-activities-to-do-at-home-with-your-kids/",
-        "words": 2009,
+        "words": 2018,
         "exact": 0,
         "per1000": 0,
         "title": 0,
@@ -127,7 +248,70 @@
           "games for 6 year olds": 0,
           "things to do with a 6 year old": 0,
           "6 year old": 1
-        }
+        },
+        "headings": [
+          "Make volcanoes",
+          "2. Build a fort",
+          "3. Play with cheerios",
+          "4. Balloon games",
+          "5. Have a “What’s in the Box?” challenge:",
+          "6. Play hide and seek",
+          "7. Create an obstacle course",
+          "8. Create your own flip books",
+          "9. Listen to a new audiobook",
+          "10. Have a movie night",
+          "11. Make slime or kinetic sand",
+          "12. Set up a pretend restaurant or grocery store",
+          "13. Learn a new board game together",
+          "14. Help your kids make a stop motion movie on the iPad",
+          "15. Take a popsicle bath",
+          "16. Have your kids count the money in their piggy banks",
+          "17. Go sledding",
+          "18. Build a Lego or Megablock castle",
+          "19. Have thirty minutes of quiet reading time",
+          "20. Have your kids write letters to their friends and mail them",
+          "21. Facetime family and friends",
+          "22. String fruit loops and make necklaces",
+          "23. Make play doh",
+          "24. Make letters and numbers on a cookie sheet with shaving cream",
+          "25. Turn boxes into arcade games",
+          "26. Have your kids create an animal hospital with their stuffed animals",
+          "27. Start a puzzle",
+          "28. Teach them a new life skill or work on manners",
+          "29. Play “I Spy”",
+          "30. Learn a new card game",
+          "My kids love UNO and Rat-a-tat cat",
+          "31.Dino Dig",
+          "32. Eat a meal on the floor and call it a “picnic”",
+          "33. Blow bubbles",
+          "34. Play Charades or download the Heads Up app",
+          "35. Make a bird feeder",
+          "36. Start building your summer bucket list",
+          "37. Set 3 goals with your kids for this year",
+          "38. Create a time capsule",
+          "39. Find a new musical artist and listen to their albums",
+          "40. Play paper football",
+          "41. Create a favorite family recipe book",
+          "42. Create a masterpiece!",
+          "43. Skittles experiment",
+          "44. Exercise together",
+          "45. Bundle up and take a winter walk",
+          "46. Use paper towel or toilet paper tubes for a ball maze",
+          "48. Add Shaving cream and food coloring to a zip lock baggie",
+          "49.Create challenges with ping pong balls and cups",
+          "5o. Use Pinterest ideas or YouTube videos to learn how to draw",
+          "51. Sticker art",
+          "52. Read a book together",
+          "53. Make a book/write a story",
+          "54. Cook together",
+          "55. Create FingerPrint Art",
+          "56. Clean together",
+          "57. Make Friendship bracelets",
+          "58. Don’t Eat Pete Game",
+          "59. Memorize a verse together.",
+          "60. Have a unique conversation"
+        ],
+        "questions": []
       }
     ],
     "median": {
@@ -149,27 +333,81 @@
     "rows": [
       {
         "url": "https://kidtivitylab.com/age/8-10-year-olds/",
-        "words": 988,
-        "exact": 0,
-        "per1000": 0,
+        "words": 1692,
+        "exact": 2,
+        "per1000": 1.2,
         "title": 0,
         "h1": 0,
-        "h1Text": "Activities for 8–10 Year Olds",
-        "heads": "1 of 38",
+        "h1Text": "Activities for 8, 9 and 10 Year Olds",
+        "heads": "2 of 44",
         "headsExact": 0,
-        "first120": 0,
-        "faq": "0 of 2",
+        "first120": 1,
+        "faq": "4 of 6",
         "variants": {
-          "activities for 8 year olds": 0,
-          "activities for 9 year olds": 0,
-          "activities for 8 10 year olds": 1,
+          "activities for 8 year olds": 3,
+          "activities for 9 year olds": 2,
+          "activities for 8 10 year olds": 0,
           "things to do with a 10 year old": 0,
-          "10 year old": 0
-        }
+          "10 year old": 1
+        },
+        "headings": [
+          "Activities for 8-year-olds and up to start with",
+          "Draw Your Own Board Game",
+          "Shadow Puppet Theater",
+          "Balloon Keep-Up",
+          "All activities for 8 to 10-year-olds",
+          "Animal Mashup",
+          "Balloon Keep-Up",
+          "Animal Yoga",
+          "Blanket Fort Reading Den",
+          "Charades for Kids",
+          "Dress-Up Relay Race",
+          "Five Things",
+          "Fizzy Pumpkin Potions",
+          "Freeze Dance",
+          "Guess the Sound",
+          "Four Corners",
+          "Hum That Tune",
+          "Hot and Cold Hide-and-Find",
+          "Draw Your Own Board Game",
+          "Hide and Seek",
+          "Hopscotch Number Hop",
+          "License Plate Alphabet Hunt",
+          "Musical Cushions",
+          "Backyard Nature Scavenger Hunt",
+          "Nature Tape Frame",
+          "Pass the Parcel",
+          "Picture Clue Treasure Hunt",
+          "Picture Memory Match",
+          "Rhyme or Not Hop",
+          "Santa Says",
+          "Sidewalk Chalk Obstacle Course",
+          "Shadow Puppet Theater",
+          "Sleeping Lions",
+          "Sink or Float Predictions",
+          "Sock Snowball Toss",
+          "Story Chain",
+          "Walk This Way",
+          "How to pick activities for 9-year-olds and older kids",
+          "Let them set constraints",
+          "Connect to a real purpose",
+          "Do not over-direct",
+          "Match the energy to the day",
+          "Questions about activities for 8 to 10-year-olds",
+          "More for this age"
+        ],
+        "questions": [
+          "What are good activities for 10-year-olds?",
+          "What are easy activities for 8-year-olds at home?",
+          "How much physical activity do kids 8 to 10 need?",
+          "What can I do with a 10-year-old who says they are bored?",
+          "How involved should I be in activities for 9-year-olds?",
+          "Where can 8-year-olds find learning games online?"
+        ]
       },
       {
         "url": "https://www.care.com/c/en-ca/101-exciting-things-to-do-with-kids-ages-9%E2%88%9212/",
-        "words": 884,
+        "words": 911,
         "exact": 0,
         "per1000": 0,
         "title": 0,
@@ -185,7 +423,9 @@
           "activities for 8 10 year olds": 0,
           "things to do with a 10 year old": 0,
           "10 year old": 0
-        }
+        },
+        "headings": [],
+        "questions": []
       },
       {
         "url": "https://lifestyle.howstuffworks.com/family/activities/10-great-after-school-activities-for-tweens.htm",
@@ -205,7 +445,9 @@
           "activities for 8 10 year olds": 0,
           "things to do with a 10 year old": 0,
           "10 year old": 0
-        }
+        },
+        "headings": [],
+        "questions": []
       },
       {
         "url": "https://parents.highlights.com/top-10-creative-and-educational-activities-kids",
@@ -225,7 +467,22 @@
           "activities for 8 10 year olds": 0,
           "things to do with a 10 year old": 0,
           "10 year old": 0
-        }
+        },
+        "headings": [
+          "1. DIY Science Experiments for Kids",
+          "2. Nature Scavenger Hunt",
+          "3. Creative Arts and Crafts Projects",
+          "4. Reading Challenges and Story Time",
+          "5. Build a Backyard Obstacle Course",
+          "6. Bake Together and Learn Math",
+          "7. Puzzle Time and Brain Teasers",
+          "8. Music and Dance Party",
+          "9. Write and Illustrate a Storybook",
+          "10. Kindness Challenges",
+          "Related Activities",
+          "Related Articles by Topic"
+        ],
+        "questions": []
       },
       {
         "url": "https://artistro.com/blogs/news/10-fun-activities-to-do-with-kids-at-home-during-school-closures",
@@ -245,11 +502,76 @@
           "activities for 8 10 year olds": 0,
           "things to do with a 10 year old": 0,
           "10 year old": 0
-        }
+        },
+        "headings": [
+          "Table of Contents:",
+          "Entertainment for kids- creative activities at home",
+          "1. Handmade Paper Crafts",
+          "2. Original Golf at Home",
+          "3. Unusual Crafts",
+          "4. Hold the Ball",
+          "5. DIY Alphabet",
+          "6. Fantastic Patterns",
+          "7. Animals and Continents",
+          "8. Mug Painting",
+          "9. Star Wars Lightsaber",
+          "10. DIY Plane Made of Straw",
+          "11. A Rainbow of Soap Bubbles",
+          "12. Unique Tennis",
+          "13. Hopscotch Game at Home",
+          "14. DIY Tic-Tac-Toe Game",
+          "15. Homemade Wooden Bracelets",
+          "16. Archaeological Excavations",
+          "17. Colored Snow, Regardless of the Season",
+          "18. Paper Plate Craft",
+          "19. Labyrinth Made of Cardboard Boxes",
+          "20. Your own Model of the Solar System",
+          "21. Discover the Underwater World",
+          "22. Draw with Prints",
+          "23. Quiz",
+          "24. Answer in a Minute",
+          "25. Draw a Story",
+          "26. Attention to the Picture",
+          "27. Didactic Games",
+          "28. Write a Fairy Tale",
+          "29. Wood Magnets",
+          "30. Constructors",
+          "31. Math Ball",
+          "32. Wonder Beast",
+          "33. Funny stories",
+          "34. Paper Masks",
+          "35. Shop",
+          "36. Fun Quest",
+          "37. Unusual Book",
+          "38. Take off Your Feathers",
+          "39. Who is Faster?",
+          "40. DIY Coasters",
+          "41. Forest Hut",
+          "42. Beauty Salon",
+          "43. Construction",
+          "44. Delicious Numbers",
+          "45. Musical Volleyball",
+          "46. Scrapbooking",
+          "47. Rebus and Crosswords",
+          "48. Rock Painting",
+          "49. Naming Game",
+          "50. Countries and Flags",
+          "More fun stuff to do at home when you're bored",
+          "Write down a list of wishes",
+          "Start a paper diary",
+          "Color a mandala",
+          "Write lyrics",
+          "Create a calendar of good habits",
+          "Read The Little Prince again",
+          "Master calligraphy"
+        ],
+        "questions": [
+          "39. Who is Faster?"
+        ]
       }
     ],
     "median": {
-      "words": 884,
+      "words": 911,
       "per1000": 0,
       "headsExact": 0,
       "first120": 0
@@ -266,41 +588,155 @@
     "rows": [
       {
         "url": "https://kidtivitylab.com/age/4-year-olds/",
-        "words": 1854,
-        "exact": 1,
-        "per1000": 0.5,
+        "words": 2598,
+        "exact": 5,
+        "per1000": 1.9,
         "title": 1,
         "h1": 1,
         "h1Text": "Activities for 4 Year Olds",
-        "heads": "1 of 71",
-        "headsExact": 1,
-        "first120": 2,
-        "faq": "0 of 2",
+        "heads": "4 of 78",
+        "headsExact": 2,
+        "first120": 3,
+        "faq": "4 of 6",
         "variants": {
-          "4 year old activities": 0,
-          "things to do with a 4 year old": 0,
-          "preschool activities": 0,
-          "4 year old": 0
-        }
+          "4 year old activities": 1,
+          "things to do with a 4 year old": 1,
+          "preschool activities": 2,
+          "4 year old": 8
+        },
+        "headings": [
+          "Preschool activities to start with",
+          "Teddy Bear Check-Up",
+          "Muffin Tin Color Sort",
+          "Animal Walk Race",
+          "Activities for 4-year-olds matched to CDC milestones",
+          "All things to do with a 4-year-old",
+          "Animal Mashup",
+          "Animal Walk Race",
+          "Balloon Keep-Up",
+          "Animal Yoga",
+          "Blanket Fort Reading Den",
+          "Broomstick Rescue Flight",
+          "Felt Button Snake",
+          "Glitter Calm-Down Bottle",
+          "Christmas Sensory Bin",
+          "Christmas Tree Ball Sort",
+          "Dress-Up Relay Race",
+          "Fall Flower Arranging",
+          "Feed the Monsters",
+          "Five Things",
+          "Fizzy Pumpkin Potions",
+          "Corn Husking Station",
+          "Follow the Leader",
+          "Freeze Dance",
+          "Guess the Sound",
+          "Four Corners",
+          "Hum That Tune",
+          "Hot and Cold Hide-and-Find",
+          "I Spy: Colors Edition",
+          "Draw Your Own Board Game",
+          "Hide and Seek",
+          "Hopscotch Number Hop",
+          "Kitchen Band Parade",
+          "Muffin Tin Color Sort",
+          "Shape Jump",
+          "Musical Cushions",
+          "Mystery Stocking",
+          "Backyard Nature Scavenger Hunt",
+          "Name Puzzle",
+          "Nature Tape Frame",
+          "Pass the Parcel",
+          "Painter's Tape Road",
+          "Picture Clue Treasure Hunt",
+          "Picture Memory Match",
+          "Pipe Cleaner Fishing",
+          "Play Dough Spiders",
+          "Outdoor Pouring Station",
+          "Pumpkin Wash Station",
+          "Pumpkin Hammering",
+          "Rainbow Ice Rescue",
+          "Rhyme or Not Hop",
+          "Rhyme Match Basket",
+          "Rice Sensory Bin",
+          "Roll and Build Tower",
+          "Salt Tray Writing",
+          "Santa Says",
+          "Sidewalk Chalk Obstacle Course",
+          "Shadow Puppet Theater",
+          "Shaving Cream Play",
+          "Sleeping Lions"
+        ],
+        "questions": [
+          "What are good activities for 4-year-olds?",
+          "How much active play does a 4-year-old need?",
+          "What games can a 4-year-old play with a sibling?",
+          "What are quiet preschool activities for a 4-year-old?",
+          "How can I encourage independent play at four?",
+          "What if losing ruins every game?"
+        ]
       },
       {
         "url": "https://littlepartners.com/blogs/news/activities-for-4-year-olds",
-        "words": 1507,
-        "exact": 16,
-        "per1000": 10.6,
+        "words": 1522,
+        "exact": 17,
+        "per1000": 11.2,
         "title": 1,
         "h1": 1,
         "h1Text": "21+ Activities for 4-Year-Olds That Make Every Day an Adventure",
         "heads": "8 of 34",
         "headsExact": 6,
-        "first120": 2,
+        "first120": 3,
         "faq": "4 of 6",
         "variants": {
           "4 year old activities": 2,
           "things to do with a 4 year old": 0,
           "preschool activities": 0,
           "4 year old": 7
-        }
+        },
+        "headings": [
+          "What Makes 4-Year-Old Activities So Important?",
+          "Learning Activities for 4-Year-Olds That Feel Like Play",
+          "1. Build-a-Word Game with Magnetic Letters",
+          "2. Nature Finds by Shape and Color",
+          "3. Alphabet Scavenger Hunt",
+          "Indoor Activities for 4-Year-Olds to Beat Boredom",
+          "4. DIY Indoor Obstacle Course",
+          "5. Making A Blanket Fort",
+          "6. Musical Freeze Dance",
+          "Creative Arts & Craft Activities for 4-Year-Olds",
+          "7. Fingerprint Art",
+          "8. Watercolour Painting",
+          "8. Recycled Material Collage",
+          "10. Puppet Making",
+          "Outdoor Activities for 4-Year-Olds to Burn Energy & Build Skills",
+          "11. Scavenger Hunt",
+          "12. Nature Bingo Sheet",
+          "13. Ball and Kicking Practice",
+          "14. Garden Helper Tasks",
+          "15. Shadow Plays",
+          "16. Chasing After Bubbles",
+          "Fine Motor & Sensory Play That Builds Focus and Control",
+          "17. Bakery",
+          "18. Sensory Bins with Rice or Sand",
+          "19. Cutting Practice with Safe Scissors",
+          "20. Climbing",
+          "21. Pouring and Scooping Station",
+          "22. Little Helper",
+          "FAQ.",
+          "How do I keep my 4-year-old busy without screens?",
+          "What are fun activities for 4-year-olds?",
+          "What are good independent activities for 4-year-olds?",
+          "How many structured activities should I do per day?",
+          "What are calming things to do with 4-year-olds before bedtime?"
+        ],
+        "questions": [
+          "What Makes 4-Year-Old Activities So Important?",
+          "How do I keep my 4-year-old busy without screens?",
+          "What are fun activities for 4-year-olds?",
+          "What are good independent activities for 4-year-olds?",
+          "How many structured activities should I do per day?",
+          "What are calming things to do with 4-year-olds before bedtime?"
+        ]
       },
       {
         "url": "https://extension.psu.edu/programs/betterkidcare/early-care/tip-pages/all/fun-with-four-year-olds",
@@ -319,21 +755,29 @@
           "things to do with a 4 year old": 0,
           "preschool activities": 0,
           "4 year old": 0
-        }
+        },
+        "headings": [
+          "What to expect from four-year-olds",
+          "Doing skills",
+          "Thinking skills",
+          "Talking skills",
+          "Skills with others",
+          "Tips for working With four-year-olds",
+          "Things to do with four-year-olds",
+          "Social Media",
+          "Social Media"
+        ],
+        "questions": []
       },
       {
         "url": "https://home.oxfordowl.co.uk/kids-activities/learning-activities-age-4-5/",
-        "error": "HTTP 403"
-      },
-      {
-        "url": "https://handsonaswegrow.com/activities/preschool-activities/4-year-olds/",
-        "words": 262,
-        "exact": 2,
-        "per1000": 7.6,
-        "title": 1,
+        "words": 598,
+        "exact": 1,
+        "per1000": 1.7,
+        "title": 0,
         "h1": 1,
-        "h1Text": "Activities for 4 Year Olds",
-        "heads": "0 of 3",
+        "h1Text": "Fun learning activities for 4-year-olds",
+        "heads": "0 of 11",
         "headsExact": 0,
         "first120": 2,
         "faq": "0 of 1",
@@ -342,7 +786,107 @@
           "things to do with a 4 year old": 0,
           "preschool activities": 0,
           "4 year old": 0
-        }
+        },
+        "headings": [
+          "Games and activities",
+          "1. Read books together",
+          "2. Go to the library",
+          "3. Sing counting songs",
+          "4. Cut and paste",
+          "5. Dressing up",
+          "6. Play maths games",
+          "What’s Inside?",
+          "Match the Shape",
+          "7. Cook together",
+          "Video: Cooking with kids"
+        ],
+        "questions": [
+          "What’s Inside?"
+        ]
+      },
+      {
+        "url": "https://handsonaswegrow.com/activities/preschool-activities/4-year-olds/",
+        "words": 1035,
+        "exact": 2,
+        "per1000": 1.9,
+        "title": 1,
+        "h1": 1,
+        "h1Text": "Activities for 4 Year Olds",
+        "heads": "0 of 102",
+        "headsExact": 0,
+        "first120": 2,
+        "faq": "0 of 1",
+        "variants": {
+          "4 year old activities": 0,
+          "things to do with a 4 year old": 0,
+          "preschool activities": 0,
+          "4 year old": 0
+        },
+        "headings": [
+          "Looking for lots of preschooler activities?",
+          "Other Ages to Explore:",
+          "Looking for something? Search for activities:",
+          "Absolutely Cute Polar Bear Craft to Make Right Now",
+          "6 Different Activities for 6 Lines of Tape",
+          "Wrapping Paper Snowflakes",
+          "Yarn Wrapped Ornaments for Window",
+          "Painting with Wheels Gone Bigger",
+          "Simple Q-Tip Painting for Kids",
+          "Nature Walk Scavenger Hunt: Leaf Counting",
+          "Tape Resist Candy Cane Painting",
+          "A Halloween Alphabet with Skeleton Bones",
+          "How to Make a Lava Lamp Experiment Without Alka Seltzer",
+          "Learning Patterns with Blocks",
+          "Building with Blocks & Technology",
+          "How Tall Are You? Measuring Activity",
+          "Cloud Themed Water Play",
+          "A String Obstacle Course to Find the Number Bonds to 10",
+          "Snow Globe Gift for Kids to Make",
+          "Decorate the Christmas Tree Activity with ABCs",
+          "20 Homemade Christmas Cards for Kids to Make",
+          "Homemade Pom Pom Christmas Lights for Fine Motor Fun",
+          "Creative No-Prep Letter Sounds Activity with Everyday Objects",
+          "Make a Color Sorting Sensory Bag with Your Kids: Super Easy & Squishy",
+          "Fun Ways to Teach Sight Words: 12 Hands-On Activities",
+          "Simple Leaf Garland to Decorate for Fall",
+          "How to Blow up a Glove Balloon: Kids Love This Experiment",
+          "Visual Addition Pom Pom Drop",
+          "Simple Block Learning Activity with Shapes & Colors",
+          "Pom Pom Target Practice for Preschoolers & Toddlers",
+          "Try A Crazy Glue Craft That Will Blow Your Mind",
+          "Pom Pom Drop Activity for Toddlers + Benefits for All Ages",
+          "Ways Kids Can Use a Slide (Other Than Sliding Down It)",
+          "Rainbow Suncatcher Made with Just the Primary Colors",
+          "LOVE Banner for Kids to Make",
+          "Easy Activity: Bottle Bowling",
+          "Interactive Reading Comprehension Activity to Love Learning",
+          "The Floor is Lava “Don’t Step in the Lava!”",
+          "Pasta Sensory Bin Activity for Free Play Exploration",
+          "Bouncy Balls Game: Silly Fun Activity for Home to Play",
+          "Super-Sized Math + Painting Activity for Kids",
+          "Simple Thanksgiving Conversation Starters for Kids",
+          "Make an Easy Rubber Band Splatter Painting with Your Preschooler",
+          "Simply Gorgeous Fall Painting Project for Kids",
+          "Fun Rubber Band Passing Fine Motor Game",
+          "Torn Paper Autumn Tree Craft for Kids",
+          "6 Things to Do With Goldfish Crackers: Activities to Cure “I’m Bored”",
+          "Blowing up a Balloon with Baking Soda and Vinegar",
+          "Simple Cardboard Airplane Craft for Kids",
+          "Look What Happens When Happy Kids Paint with Mud",
+          "13 No-Prep Games to Play Over FaceTime (or Skype)",
+          "Sparkly Spring Tree Craft for Toddlers to Make",
+          "Silly Rolling Number Matching Game",
+          "Does it Sink or Float Experiment for Toddlers",
+          "Go on a Christmas Light Scavenger Hunt in the House",
+          "Easily Make Tinted Jars with This Simple Painting Glass Jars Idea",
+          "Make These Easy Snowflakes for a Snowy Garland",
+          "Spider Web Scavenger Hunt for Halloween",
+          "Sticker Christmas Tree Craft for Kids",
+          "No-Carve Monster Pumpkins for Halloween"
+        ],
+        "questions": [
+          "Looking for lots of preschooler activities?"
+        ]
       },
       {
         "url": "https://technosapiens.substack.com/p/67-screen-free-activities-for-kids",
@@ -361,14 +905,26 @@
           "things to do with a 4 year old": 0,
           "preschool activities": 0,
           "4 year old": 0
-        }
+        },
+        "headings": [
+          "What to do with kids when it's dark and cold this winter",
+          "Screen-free activities to get you through the winter",
+          "Activities to get outside",
+          "Activities that double as chores",
+          "Places to go (paid)",
+          "Places to go (free)",
+          "At-home activities (higher energy)",
+          "At-home activities (lower energy)",
+          "A quick survey"
+        ],
+        "questions": []
       }
     ],
     "median": {
-      "words": 632,
-      "per1000": 0,
+      "words": 1035,
+      "per1000": 1.7,
       "headsExact": 0,
-      "first120": 0
+      "first120": 2
     }
   },
   "quiet-time": {
@@ -382,26 +938,82 @@
     "rows": [
       {
         "url": "https://kidtivitylab.com/situations/quiet-time/",
-        "words": 1250,
-        "exact": 1,
-        "per1000": 0.8,
+        "words": 1581,
+        "exact": 8,
+        "per1000": 5.1,
         "title": 1,
         "h1": 1,
-        "h1Text": "Quiet Time Activities",
-        "heads": "2 of 45",
-        "headsExact": 1,
-        "first120": 1,
-        "faq": "1 of 2",
+        "h1Text": "Quiet Time Activities for Kids",
+        "heads": "5 of 46",
+        "headsExact": 4,
+        "first120": 4,
+        "faq": "5 of 6",
         "variants": {
-          "quiet activities for kids": 0,
-          "quiet time activities for kids": 0,
-          "quiet time activities for preschoolers": 0,
-          "quiet time": 5
-        }
+          "quiet activities for kids": 2,
+          "quiet time activities for kids": 2,
+          "quiet time activities for preschoolers": 1,
+          "quiet time": 13
+        },
+        "headings": [
+          "Quiet time activities for three kinds of rest",
+          "Muffin Tin Color Sort",
+          "Glitter Calm-Down Bottle",
+          "Story Chain",
+          "All quiet time activities",
+          "Animal Yoga",
+          "Blanket Fort Reading Den",
+          "Felt Button Snake",
+          "Glitter Calm-Down Bottle",
+          "Bottle Cap Twist Station",
+          "Christmas Sensory Bin",
+          "Fall Flower Arranging",
+          "Figurine Book Match",
+          "Corn Husking Station",
+          "Guess the Sound",
+          "Hum That Tune",
+          "I Spy: Colors Edition",
+          "Laundry Basket Pull",
+          "Muffin Tin Color Sort",
+          "Mystery Stocking",
+          "Name Puzzle",
+          "No-Mess Paint Bag",
+          "Photo Flap Book",
+          "Picture Memory Match",
+          "Pipe Cleaner Fishing",
+          "Pom-Pom Whisk Rescue",
+          "Posting Box",
+          "Pumpkin Wash Station",
+          "Rhyme Match Basket",
+          "Rice Sensory Bin",
+          "Roll and Build Tower",
+          "Salt Tray Writing",
+          "Shadow Puppet Theater",
+          "Sleeping Lions",
+          "Snowman Bottle Fill",
+          "Sock Match and Sort",
+          "Sponge Water Transfer",
+          "Story Chain",
+          "Syllable Clap Names",
+          "Teddy Bear Check-Up",
+          "How to set up quiet time activities that stick",
+          "Start short, then extend",
+          "Rotate a quiet time basket",
+          "Use a visual timer or clock cue",
+          "Let them play independently",
+          "Quiet time activities: common questions"
+        ],
+        "questions": [
+          "What are good quiet time activities for kids who no longer nap?",
+          "How do I build a quiet time basket?",
+          "How long should quiet time last?",
+          "What quiet activities for kids work in a small space?",
+          "Are quiet time activities for preschoolers different from older kids?",
+          "What if my child will not stay in one place?"
+        ]
       },
       {
         "url": "https://themomhour.com/quiet-time-tips-for-kids/",
-        "words": 1911,
+        "words": 1941,
         "exact": 1,
         "per1000": 0.5,
         "title": 0,
@@ -415,8 +1027,20 @@
           "quiet activities for kids": 0,
           "quiet time activities for kids": 0,
           "quiet time activities for preschoolers": 0,
-          "quiet time": 42
-        }
+          "quiet time": 43
+        },
+        "headings": [
+          "Here are our essential tips for creating a successful quiet time routine:",
+          "Spend a little one-on-one time before starting quiet time",
+          "Start small and work your way up",
+          "Use a visual timer",
+          "Let them know what to expect and be consistent",
+          "Set up a video monitor",
+          "Provide incentives for a successful quiet time",
+          "Calm music or audio books",
+          "Special toys and activities reserved for quiet time"
+        ],
+        "questions": []
       },
       {
         "url": "https://theeverymom.com/quiet-time-activities/",
@@ -424,7 +1048,7 @@
       },
       {
         "url": "https://www.engaginglittles.com/quiet-time-basket-ideas-and-routine/",
-        "words": 1095,
+        "words": 1104,
         "exact": 0,
         "per1000": 0,
         "title": 0,
@@ -438,31 +1062,41 @@
           "quiet activities for kids": 0,
           "quiet time activities for kids": 0,
           "quiet time activities for preschoolers": 0,
-          "quiet time": 10
-        }
+          "quiet time": 11
+        },
+        "headings": [
+          "Simple Dinosaur Activities",
+          "Ice Cream Play Dough Tray",
+          "Gingerbread Themed CENTERS"
+        ],
+        "questions": []
       },
       {
         "url": "https://nateandrachael.com/quiet-time-activities/",
-        "words": 1577,
-        "exact": 2,
-        "per1000": 1.3,
+        "words": 1601,
+        "exact": 3,
+        "per1000": 1.9,
         "title": 1,
         "h1": 0,
         "h1Text": "Haute Happenings 2",
         "heads": "1 of 1",
         "headsExact": 1,
-        "first120": 0,
+        "first120": 1,
         "faq": "0 of 0",
         "variants": {
           "quiet activities for kids": 0,
           "quiet time activities for kids": 0,
           "quiet time activities for preschoolers": 0,
-          "quiet time": 24
-        }
+          "quiet time": 26
+        },
+        "headings": [
+          "Quiet Time Activities"
+        ],
+        "questions": []
       },
       {
         "url": "https://mamameganallysa.com/quiet-time-bins-for-preschoolers/",
-        "words": 849,
+        "words": 877,
         "exact": 0,
         "per1000": 0,
         "title": 0,
@@ -476,31 +1110,48 @@
           "quiet activities for kids": 0,
           "quiet time activities for kids": 0,
           "quiet time activities for preschoolers": 0,
-          "quiet time": 27
-        }
+          "quiet time": 29
+        },
+        "headings": [
+          "A quick refresher on quiet time.",
+          "How quiet time has changed",
+          "Gotta keep those quiet time bins organized!",
+          "Quiet time bin ideas for a Preschooler",
+          "Quiet time bins can be pure magic!",
+          "I challenge you to build your own quiet time bins ."
+        ],
+        "questions": []
       },
       {
         "url": "https://handsonaswegrow.com/quiet-activities-for-preschoolers/",
-        "words": 990,
-        "exact": 5,
+        "words": 1185,
+        "exact": 6,
         "per1000": 5.1,
         "title": 1,
         "h1": 1,
         "h1Text": "Preschoolers Quiet Time Activities Perfect for 4 Year old’s",
         "heads": "3 of 5",
         "headsExact": 2,
-        "first120": 3,
+        "first120": 4,
         "faq": "0 of 0",
         "variants": {
           "quiet activities for kids": 0,
           "quiet time activities for kids": 0,
           "quiet time activities for preschoolers": 3,
-          "quiet time": 14
-        }
+          "quiet time": 15
+        },
+        "headings": [
+          "Quiet Time Activities for Preschoolers",
+          "Quiet Time Activities for Preschoolers We’ve Tried with a 4 Year Old",
+          "Quiet Time Busy Activities For 4 Year Old’s on My To-Try List",
+          "What are your go-to busy play activities for your kids? We’d love to collect more of your genius ideas!",
+          "Reader Interactions"
+        ],
+        "questions": []
       }
     ],
     "median": {
-      "words": 1095,
+      "words": 1185,
       "per1000": 0.5,
       "headsExact": 0,
       "first120": 0
@@ -517,22 +1168,63 @@
     "rows": [
       {
         "url": "https://kidtivitylab.com/themes/active-games/",
-        "words": 643,
-        "exact": 0,
-        "per1000": 0,
-        "title": 0,
-        "h1": 0,
-        "h1Text": "Active Games",
-        "heads": "3 of 26",
-        "headsExact": 0,
-        "first120": 0,
-        "faq": "1 of 2",
+        "words": 1215,
+        "exact": 5,
+        "per1000": 4.1,
+        "title": 1,
+        "h1": 1,
+        "h1Text": "Active Games for Kids",
+        "heads": "4 of 31",
+        "headsExact": 2,
+        "first120": 3,
+        "faq": "5 of 6",
         "variants": {
-          "active games": 1,
-          "indoor active games": 0,
-          "active play": 3,
+          "active games": 10,
+          "indoor active games": 1,
+          "active play": 4,
           "physical activities for kids": 0
-        }
+        },
+        "headings": [
+          "Start with these active games",
+          "Freeze Dance",
+          "Balloon Keep-Up",
+          "Animal Walk Race",
+          "All active games for kids",
+          "Animal Mashup",
+          "Animal Walk Race",
+          "Balloon Keep-Up",
+          "Animal Yoga",
+          "Broomstick Rescue Flight",
+          "Dress-Up Relay Race",
+          "Follow the Leader",
+          "Freeze Dance",
+          "Four Corners",
+          "Hide and Seek",
+          "Hopscotch Number Hop",
+          "Kitchen Band Parade",
+          "Shape Jump",
+          "Musical Cushions",
+          "Backyard Nature Scavenger Hunt",
+          "Rhyme or Not Hop",
+          "Santa Says",
+          "Sidewalk Chalk Obstacle Course",
+          "Sock Snowball Toss",
+          "Walk This Way",
+          "Make active play safer and easier to stop",
+          "Clear the room before you call the kids",
+          "Pick control over speed",
+          "Announce the final round",
+          "Check the small stuff",
+          "Active games for kids: FAQ"
+        ],
+        "questions": [
+          "What are good active games for kids indoors?",
+          "How much physical activity do kids need each day?",
+          "Can you play active games in a small space?",
+          "Which active games have no elimination?",
+          "How do you calm kids down after active play?",
+          "Do active games need equipment?"
+        ]
       },
       {
         "url": "https://activeforlife.com/50-indoor-physical-activities-for-kids/",
@@ -555,7 +1247,9 @@
           "indoor active games": 0,
           "active play": 0,
           "physical activities for kids": 0
-        }
+        },
+        "headings": [],
+        "questions": []
       },
       {
         "url": "https://fitnessbythesea.com/educational-and-stem-activities/75-diy-kids-games-and-activities-for-indoors-or-outdoors/",
@@ -574,7 +1268,70 @@
           "indoor active games": 0,
           "active play": 1,
           "physical activities for kids": 0
-        }
+        },
+        "headings": [
+          "Quick and Easy DIY Kids Games (Minimal Prep, Maximum Fun)",
+          "1. Simon Says",
+          "2. Freeze Dance",
+          "3. Red Light, Green Light",
+          "4. Follow the Leader",
+          "5. Hide and Seek (Classic or Sardines)",
+          "6. I Spy (Anywhere, Anytime)",
+          "7. 20 Questions (Animal, Vegetable, Mineral)",
+          "8. Charades (Kids’ Edition)",
+          "9. The Floor Is Lava",
+          "10. Balloon Keep-Up",
+          "11. Laundry Basket Sock Toss",
+          "12. Indoor Bowling",
+          "13. Hot Potato",
+          "14. Duck, Duck, Goose",
+          "15. Shadow Tag",
+          "16. Freeze Tag",
+          "17. Rock, Paper, Scissors Tournament",
+          "18. Limbo Challenge",
+          "19. Hand-Clap Games",
+          "20. Musical Chairs",
+          "21. Memory Tray Game",
+          "22. Color Scavenger Hunt",
+          "23. Storytelling Round Robin",
+          "24. DIY Indoor Scavenger Hunt",
+          "25. Silly Faces Try-Not-to-Laugh Challenge",
+          "DIY Kids Games for Toddlers (Ages 3-5)",
+          "26. Sensory Bin Treasure Hunt",
+          "27. Color Sorting Race",
+          "28. Pom-Pom Drop Game",
+          "29. Bubble Blowing Chase",
+          "30. Ribbon Dance Party",
+          "31. Laundry Basket Sled Ride",
+          "32. Follow the Ribbon Trail",
+          "33. Animal Dance Freeze (Toddlers)",
+          "34. DIY Matching Game (with Cards or Cups)",
+          "35. Hide the Plush Animal",
+          "36. Shape Hunt",
+          "37. Bedsheet Parachute Fun",
+          "38. Silly Simon Says (Toddler Edition)",
+          "39. Egg and Spoon Balance Walk",
+          "40. Sponge Water Transfer",
+          "41. Toddler Obstacle Course (Pillow Crawl)",
+          "42. Bubble Wrap Stomp Painting",
+          "43. Magnetic Fishing Game",
+          "44. Bucket Toss (Toddler Edition)",
+          "45. Pillow Stepping Stones",
+          "46. Pom-Pom Straw Blow Race",
+          "47. Sidewalk Water Painting",
+          "48. Coin Drop Bank Game",
+          "49. Follow the Sound (Hide and Seek Noise)",
+          "50. Mirror Movement (Copycat Game)",
+          "Creative DIY Games & Crafts with Household Items",
+          "51. Homemade Playdough Creations",
+          "52. DIY Slime Time",
+          "53. Cardboard Box Fort",
+          "54. Shoebox Marble Maze",
+          "55. Plastic Bottle Bowling",
+          "56. Paper Plate Ring Toss",
+          "57. Backyard Mini Golf Course"
+        ],
+        "questions": []
       },
       {
         "url": "https://ffpeds.com/active-indoor-games-for-kids/",
@@ -593,7 +1350,11 @@
           "indoor active games": 0,
           "active play": 0,
           "physical activities for kids": 0
-        }
+        },
+        "headings": [
+          "Teen Loneliness: Signs, Causes, and How to Help"
+        ],
+        "questions": []
       },
       {
         "url": "https://napacenter.org/indoor-activities-for-kids/",
@@ -616,7 +1377,48 @@
           "indoor active games": 0,
           "active play": 0,
           "physical activities for kids": 0
-        }
+        },
+        "headings": [
+          "Explore Your Options:",
+          "Active Games",
+          "1. Obstacle Course",
+          "2. Scooter Races",
+          "3. Animal Tag",
+          "4. Four Square",
+          "5. Bicycle Fun",
+          "6. Sharks and Minnows",
+          "7. Kick the Can",
+          "8. Opinion Tag",
+          "Water Games",
+          "9. Sponge Tennis",
+          "10. Water Cup Races",
+          "11. Sponge Tag",
+          "12. Frozen Feet",
+          "13. Over Under Sponge Relay",
+          "14. Melt the Ice",
+          "15. DIY Sprinkler",
+          "16. Water Balloon Toss",
+          "17. Water Limbo",
+          "18. Drip, Drip Drench!",
+          "19. Ping Pong Toss",
+          "Messy Games",
+          "20. Egg Roulette and Other Egg Games",
+          "21. Rainbow Tag",
+          "22. Squirt Gun Painting/Tag",
+          "Even More Games",
+          "23. Parachute Games",
+          "24. Bean Bag Ladder & Hula Blockers",
+          "25. Ball Pit Search",
+          "26. Giant Games",
+          "27. Sidewalk Chalk Simon",
+          "28. Snakes and Worms",
+          "29. Quarter Bounce",
+          "30. Marbles",
+          "31. Simon Says",
+          "32. Scavenger Hunt",
+          "33. Traditional Games"
+        ],
+        "questions": []
       }
     ],
     "median": {
@@ -638,23 +1440,49 @@
     "rows": [
       {
         "url": "https://kidtivitylab.com/activities/blanket-fort-reading-den/",
-        "words": 505,
-        "exact": 0,
-        "per1000": 0,
+        "words": 671,
+        "exact": 9,
+        "per1000": 13.4,
         "title": 1,
         "h1": 1,
         "h1Text": "Blanket Fort Reading Den",
-        "heads": "0 of 17",
-        "headsExact": 0,
-        "first120": 1,
-        "faq": "2 of 2",
+        "heads": "3 of 18",
+        "headsExact": 3,
+        "first120": 4,
+        "faq": "4 of 4",
         "variants": {
-          "how to make a blanket fort": 0,
-          "blanket fort ideas": 0,
-          "reading fort": 0,
-          "reading nook": 0,
-          "fort": 4
-        }
+          "how to make a blanket fort": 1,
+          "blanket fort ideas": 2,
+          "reading fort": 1,
+          "reading nook": 2,
+          "fort": 13
+        },
+        "headings": [
+          "At a glance",
+          "Before you start",
+          "How to make a blanket fort",
+          "Why kids love it",
+          "What they’re learning",
+          "Blanket fort ideas",
+          "Sick-day nest",
+          "Independent engineering",
+          "Story setting",
+          "No chairs needed",
+          "If it’s not going to plan",
+          "The roof keeps falling",
+          "Building becomes an argument",
+          "Blanket fort FAQ",
+          "Try next",
+          "Glitter Calm-Down Bottle",
+          "Shadow Puppet Theater",
+          "Animal Yoga"
+        ],
+        "questions": [
+          "How do you make a blanket fort without chairs?",
+          "What are good blanket fort ideas for a reading nook?",
+          "Is a flashlight safe inside the fort?",
+          "How do you keep a blanket fort from falling down?"
+        ]
       },
       {
         "url": "https://creativecollectivema.com/10-epic-blanket-forts-and-how-to-build-one-of-your-own/",
@@ -662,9 +1490,9 @@
       },
       {
         "url": "https://prettyprovidence.com/how-to-build-blanket-fort-tips-tricks/",
-        "words": 1294,
-        "exact": 11,
-        "per1000": 8.5,
+        "words": 1312,
+        "exact": 12,
+        "per1000": 9.1,
         "title": 1,
         "h1": 1,
         "h1Text": "How To Build The Best Blanket Fort",
@@ -677,8 +1505,28 @@
           "blanket fort ideas": 1,
           "reading fort": 0,
           "reading nook": 0,
-          "fort": 37
-        }
+          "fort": 38
+        },
+        "headings": [
+          "Blanket Fort Expertise",
+          "How to Build A Fort",
+          "Fort Ideas Video",
+          "Items to Use:",
+          "Fasteners:",
+          "Enhance Your Fort",
+          "Here is our loose tutorial for how to build a blanket fort:",
+          "More Blanket Fort Ideas",
+          "More Favorites from Pretty Providence",
+          "How to Build a Blanket Fort",
+          "Video",
+          "Equipment",
+          "Materials",
+          "Instructions",
+          "Notes",
+          "More Let's Have Some Fun!",
+          "44 Comments"
+        ],
+        "questions": []
       },
       {
         "url": "https://www.gracepiperfields.com/home/2019/3/9/how-to-build-the-ultimate-blanket-fort",
@@ -698,7 +1546,20 @@
           "reading fort": 0,
           "reading nook": 0,
           "fort": 8
-        }
+        },
+        "headings": [
+          "Step 1:",
+          "Build the foundation of the fort",
+          "Step 2:",
+          "Set the mood",
+          "Step 3:",
+          "Provide Treats",
+          "Step 4:",
+          "Play Games",
+          "Jungle Adventures in Costa Rica 🐒",
+          "Behind the Scenes of my First Music Video!"
+        ],
+        "questions": []
       },
       {
         "url": "https://www.softminkyblankets.com/blogs/blog/how-to-build-a-blanket-fort",
@@ -718,7 +1579,21 @@
           "reading fort": 0,
           "reading nook": 2,
           "fort": 28
-        }
+        },
+        "headings": [
+          "Why Blanket Forts Are the Ultimate Cozy Escape",
+          "Blanket Fort Materials and Supplies You'll Need",
+          "How to Build a Blanket Fort Step by Step",
+          "Best Places to Build a Blanket Fort at Home",
+          "How to Make Your Blanket Fort More Comfortable",
+          "Turn Any Room Into Your Coziest Spot",
+          "Related Articles",
+          "Shop this article",
+          "Original Hugs Cotton Candy Caramel Blanket",
+          "Original Hugs Butter Yellow Blanket",
+          "Original Hugs Blossom Blanket"
+        ],
+        "questions": []
       },
       {
         "url": "https://www.instructables.com/Fort-Making/",
@@ -738,13 +1613,15 @@
           "reading fort": 0,
           "reading nook": 0,
           "fort": 0
-        }
+        },
+        "headings": [],
+        "questions": []
       },
       {
         "url": "https://woodandhearts.com/blogs/news/blanket-fort-ideas",
-        "words": 1242,
-        "exact": 9,
-        "per1000": 7.2,
+        "words": 1280,
+        "exact": 10,
+        "per1000": 7.8,
         "title": 1,
         "h1": 1,
         "h1Text": "Blanket Fort Ideas for Kids Using Montessori-Inspired Furniture",
@@ -754,16 +1631,31 @@
         "faq": "1 of 1",
         "variants": {
           "how to make a blanket fort": 0,
-          "blanket fort ideas": 3,
+          "blanket fort ideas": 4,
           "reading fort": 0,
           "reading nook": 0,
-          "fort": 24
-        }
+          "fort": 25
+        },
+        "headings": [
+          "How to Build a Blanket Fort?",
+          "Choose a Location",
+          "Gather Materials",
+          "Build the Base",
+          "Secure the Blankets",
+          "Check for Safety",
+          "Make It Cozy Inside",
+          "Ready-Made Blanket Fort Solutions from WoodandHearts",
+          "Other Products That Work as Blanket Fort Bases",
+          "Enjoy the Magic!"
+        ],
+        "questions": [
+          "How to Build a Blanket Fort?"
+        ]
       }
     ],
     "median": {
-      "words": 1242,
-      "per1000": 8.5,
+      "words": 1280,
+      "per1000": 9.1,
       "headsExact": 3,
       "first120": 3
     }
@@ -779,22 +1671,48 @@
     "rows": [
       {
         "url": "https://kidtivitylab.com/activities/hide-and-seek/",
-        "words": 625,
-        "exact": 2,
-        "per1000": 3.2,
+        "words": 790,
+        "exact": 11,
+        "per1000": 13.9,
         "title": 1,
         "h1": 1,
         "h1Text": "Hide and Seek",
-        "heads": "0 of 18",
-        "headsExact": 0,
-        "first120": 1,
-        "faq": "2 of 2",
+        "heads": "3 of 18",
+        "headsExact": 3,
+        "first120": 4,
+        "faq": "4 of 4",
         "variants": {
-          "how to play hide and seek": 0,
-          "hide and seek rules": 0,
+          "how to play hide and seek": 2,
+          "hide and seek rules": 2,
           "hide and seek for kids": 0,
           "hide and go seek": 0
-        }
+        },
+        "headings": [
+          "At a glance",
+          "Before you start",
+          "How to play hide and seek",
+          "Watch this activity",
+          "Why kids love it",
+          "What they’re learning",
+          "Hide and seek variations",
+          "Sardines",
+          "Hide the toy",
+          "Flashlight seek",
+          "If it’s not going to plan",
+          "My toddler keeps hiding in the same spot",
+          "The seeker gives up and gets upset",
+          "Hide and seek FAQ",
+          "Try next",
+          "Animal Walk Race",
+          "Follow the Leader",
+          "Four Corners"
+        ],
+        "questions": [
+          "What age can kids play hide and seek?",
+          "What are the basic hide and seek rules?",
+          "How do you make hide and seek safe indoors?",
+          "How do you play hide and seek with a toddler?"
+        ]
       },
       {
         "url": "https://www.wikihow.com/Play-Hide-and-Go-Seek",
@@ -813,7 +1731,35 @@
           "hide and seek rules": 0,
           "hide and seek for kids": 0,
           "hide and go seek": 10
-        }
+        },
+        "headings": [
+          "Log in",
+          "Hide and Seek Video Tutorial",
+          "Steps",
+          "Hide and Go Seek Rules",
+          "Playing Different Variations",
+          "Want to save this article? Download it as a PDF.",
+          "Community Q&A",
+          "Tips",
+          "Warnings",
+          "You Might Also Like",
+          "References",
+          "About This Article",
+          "Reader Success Stories",
+          "Did this article help you?",
+          "Quizzes & Games",
+          "You Might Also Like",
+          "Trending Articles",
+          "Trending Articles",
+          "Take the Quiz. Face the Truth. 🔥",
+          "Decode Yourself 🧩",
+          "Featured Videos",
+          "Self-Discovery",
+          "From Our Experts"
+        ],
+        "questions": [
+          "Did this article help you?"
+        ]
       },
       {
         "url": "https://www.britannica.com/topic/hide-and-seek-game",
@@ -825,22 +1771,49 @@
       },
       {
         "url": "https://hideandseek.world/blog/rules-of-hide-and-seek",
-        "words": 876,
-        "exact": 12,
-        "per1000": 13.7,
+        "words": 906,
+        "exact": 13,
+        "per1000": 14.3,
         "title": 1,
         "h1": 1,
         "h1Text": "How to Play Hide and Seek: The Rules in 5 Simple Steps",
         "heads": "6 of 18",
         "headsExact": 6,
-        "first120": 3,
+        "first120": 4,
         "faq": "4 of 5",
         "variants": {
-          "how to play hide and seek": 2,
+          "how to play hide and seek": 3,
           "hide and seek rules": 0,
           "hide and seek for kids": 0,
           "hide and go seek": 0
-        }
+        },
+        "headings": [
+          "How to Play Hide and Seek: The Rules (30 Second Version)",
+          "House Rules to Agree on First",
+          "Pro Tips 🏆",
+          "Different Ways to Play",
+          "🐟 Sardines",
+          "🌙 Manhunt",
+          "🥫 Kick the Can",
+          "Fun Fact",
+          "How to Play Hide and Seek Online",
+          "Frequently Asked Questions",
+          "What are the basic rules of hide and seek?",
+          "How long should the seeker count?",
+          "Who wins in hide and seek?",
+          "How many players do you need for hide and seek?",
+          "Can you play hide and seek online?",
+          "Check out some of our other articles!",
+          "6 Best Online Games to Play With Strangers in Your Browser",
+          "7 Best Free Geography Games, Solo and Multiplayer"
+        ],
+        "questions": [
+          "What are the basic rules of hide and seek?",
+          "How long should the seeker count?",
+          "Who wins in hide and seek?",
+          "How many players do you need for hide and seek?",
+          "Can you play hide and seek online?"
+        ]
       },
       {
         "url": "https://www.scouts.org.uk/activities/hide-and-seek/",
@@ -863,14 +1836,21 @@
           "hide and seek rules": 0,
           "hide and seek for kids": 0,
           "hide and go seek": 0
-        }
+        },
+        "headings": [
+          "The benefits of playing hide and seek with toddlers",
+          "How to play hide and seek with toddlers",
+          "Other games to play with toddlers",
+          "In case you missed it"
+        ],
+        "questions": []
       }
     ],
     "median": {
-      "words": 876,
+      "words": 906,
       "per1000": 10.8,
       "headsExact": 2,
-      "first120": 3
+      "first120": 4
     }
   },
   "freeze-dance": {
@@ -884,22 +1864,47 @@
     "rows": [
       {
         "url": "https://kidtivitylab.com/activities/freeze-dance/",
-        "words": 544,
-        "exact": 2,
-        "per1000": 3.7,
+        "words": 722,
+        "exact": 7,
+        "per1000": 9.7,
         "title": 1,
         "h1": 1,
         "h1Text": "Freeze Dance",
-        "heads": "0 of 17",
-        "headsExact": 0,
-        "first120": 1,
-        "faq": "2 of 2",
+        "heads": "3 of 17",
+        "headsExact": 3,
+        "first120": 4,
+        "faq": "2 of 4",
         "variants": {
-          "freeze dance game": 0,
-          "how to play freeze dance": 0,
+          "freeze dance game": 1,
+          "how to play freeze dance": 1,
           "freeze dance for kids": 0,
-          "freeze dance poses": 0
-        }
+          "freeze dance poses": 1
+        },
+        "headings": [
+          "At a glance",
+          "Before you start",
+          "How to play freeze dance",
+          "Why kids love it",
+          "What they’re learning",
+          "Freeze dance ideas and poses",
+          "Jingle bell freeze",
+          "Pose rounds",
+          "Slow-motion round",
+          "Freeze judge",
+          "If it’s not going to plan",
+          "A child keeps 'losing' and melts down",
+          "Freeze dance FAQ",
+          "Try next",
+          "Animal Mashup",
+          "Animal Walk Race",
+          "Balloon Keep-Up"
+        ],
+        "questions": [
+          "What age is freeze dance for?",
+          "Is it a good birthday party game?",
+          "What are good freeze dance poses for kids?",
+          "What do you need to play?"
+        ]
       },
       {
         "url": "https://www.playworks.org/game-library/dance-freeze/",
@@ -918,26 +1923,42 @@
           "how to play freeze dance": 0,
           "freeze dance for kids": 0,
           "freeze dance poses": 0
-        }
+        },
+        "headings": [
+          "Development Goal",
+          "Before You Start",
+          "How to Play",
+          "Variations"
+        ],
+        "questions": []
       },
       {
         "url": "https://readychild.org/activity/freeze-dance/",
-        "words": 439,
-        "exact": 1,
-        "per1000": 2.3,
+        "words": 503,
+        "exact": 3,
+        "per1000": 6,
         "title": 1,
         "h1": 0,
         "h1Text": "The Ready Child",
-        "heads": "0 of 2",
-        "headsExact": 0,
-        "first120": 1,
+        "heads": "1 of 4",
+        "headsExact": 1,
+        "first120": 2,
         "faq": "0 of 1",
         "variants": {
           "freeze dance game": 0,
           "how to play freeze dance": 0,
           "freeze dance for kids": 0,
           "freeze dance poses": 0
-        }
+        },
+        "headings": [
+          "Freeze Dance!",
+          "Introduction",
+          "Gather Materials",
+          "Activity"
+        ],
+        "questions": [
+          "Need some fresh variations?"
+        ]
       },
       {
         "url": "https://www.wikihow.com/Play-Freeze-Dance",
@@ -956,7 +1977,35 @@
           "how to play freeze dance": 1,
           "freeze dance for kids": 0,
           "freeze dance poses": 0
-        }
+        },
+        "headings": [
+          "Log in",
+          "Steps",
+          "Planning Out the Game",
+          "Playing Freeze Dance",
+          "Playing with Different Variations",
+          "Expert Q&A",
+          "Tips",
+          "Things You'll Need",
+          "You Might Also Like",
+          "References",
+          "About This Article",
+          "Reader Success Stories",
+          "Did this article help you?",
+          "Quizzes & Games",
+          "You Might Also Like",
+          "Trending Articles",
+          "Trending Articles",
+          "Take the Quiz. Face the Truth. 🔥",
+          "Decode Yourself 🧩",
+          "Featured Videos",
+          "Hot Takes Only 🔥",
+          "Your Daily Dose of Fun 🎉"
+        ],
+        "questions": [
+          "Did this article help you?",
+          "How can I play a freeze dance game at home with my kids?"
+        ]
       },
       {
         "url": "https://thegeniusofplay.org/tgop/genius/play-ideas-tips/play-ideas/freeze-dance.aspx",
@@ -975,7 +2024,9 @@
           "how to play freeze dance": 0,
           "freeze dance for kids": 0,
           "freeze dance poses": 0
-        }
+        },
+        "headings": [],
+        "questions": []
       },
       {
         "url": "https://blueorangegames.com/games/freeze-dance-with-chilly",
@@ -994,13 +2045,15 @@
           "how to play freeze dance": 0,
           "freeze dance for kids": 0,
           "freeze dance poses": 0
-        }
+        },
+        "headings": [],
+        "questions": []
       }
     ],
     "median": {
-      "words": 439,
-      "per1000": 2.3,
-      "headsExact": 0,
+      "words": 503,
+      "per1000": 2.4,
+      "headsExact": 1,
       "first120": 1
     }
   },
@@ -1015,22 +2068,47 @@
     "rows": [
       {
         "url": "https://kidtivitylab.com/activities/balloon-keep-up/",
-        "words": 538,
-        "exact": 1,
-        "per1000": 1.9,
+        "words": 687,
+        "exact": 7,
+        "per1000": 10.2,
         "title": 1,
         "h1": 1,
         "h1Text": "Balloon Keep-Up",
-        "heads": "0 of 17",
-        "headsExact": 0,
-        "first120": 1,
-        "faq": "1 of 2",
+        "heads": "3 of 17",
+        "headsExact": 2,
+        "first120": 4,
+        "faq": "3 of 4",
         "variants": {
-          "balloon keep up game": 0,
-          "balloon games for kids": 0,
+          "balloon keep up game": 2,
+          "balloon games for kids": 1,
           "keep the balloon up": 0,
-          "balloon game": 0
-        }
+          "balloon game": 1
+        },
+        "headings": [
+          "At a glance",
+          "Before you start",
+          "How to play balloon keep up",
+          "Why kids love it",
+          "What they’re learning",
+          "More balloon games for kids",
+          "Body part rounds",
+          "Balloon volleyball",
+          "Two-balloon panic",
+          "If it’s not going to plan",
+          "One tall child dominates every hit",
+          "The balloon keeps drifting into no-go zones",
+          "Balloon keep up FAQ",
+          "Try next",
+          "Animal Mashup",
+          "Animal Walk Race",
+          "Dress-Up Relay Race"
+        ],
+        "questions": [
+          "How do you play the balloon keep up game?",
+          "What age can kids play balloon keep up?",
+          "How many kids can play at once?",
+          "Is balloon keep up safe indoors?"
+        ]
       },
       {
         "url": "https://brisbanekids.com.au/10-best-balloon-games-kids/",
@@ -1053,7 +2131,15 @@
           "balloon games for kids": 0,
           "keep the balloon up": 0,
           "balloon game": 1
-        }
+        },
+        "headings": [
+          "12 Games With Balloons",
+          "Balloon Pop",
+          "Water volleyball balloon game",
+          "Balloon Bash",
+          "Wrapping Up"
+        ],
+        "questions": []
       },
       {
         "url": "https://bostonparentspaper.com/balloon-games-for-kids/",
@@ -1076,11 +2162,13 @@
           "balloon games for kids": 0,
           "keep the balloon up": 0,
           "balloon game": 0
-        }
+        },
+        "headings": [],
+        "questions": []
       },
       {
         "url": "https://mysillysquirts.com/easy-balloon-games-for-kids/",
-        "words": 1184,
+        "words": 1219,
         "exact": 0,
         "per1000": 0,
         "title": 0,
@@ -1092,14 +2180,37 @@
         "faq": "0 of 0",
         "variants": {
           "balloon keep up game": 0,
-          "balloon games for kids": 3,
+          "balloon games for kids": 5,
           "keep the balloon up": 0,
-          "balloon game": 6
-        }
+          "balloon game": 7
+        },
+        "headings": [
+          "#1: Balloon Stomp",
+          "#2: Riddle Balloon Game",
+          "#3: Balloon Pop Surprise Game",
+          "#4: Bombs Away Water Balloon Game",
+          "#5: Balloon Pop Scavenger Hunt",
+          "#6: Balloon Dart Game",
+          "#7: Water Balloon Volleyball",
+          "#8: Balloon Rocket Races",
+          "#9: Balloon Pop Roulette",
+          "#10: Kangaroo Hop",
+          "#11: Hot potato or Keepy Uppy",
+          "#12: Bubble Butt",
+          "#13: Balloon Launch and Catch",
+          "#14: Water Balloon Toss",
+          "#15: Water Balloon on Spoon Race",
+          "#16: Balloon Hockey",
+          "#17: Balloon Spin the Bottle",
+          "#18: Surprise Pop",
+          "#19: Balloon sniper",
+          "#20: Mystery Sensory Balloons"
+        ],
+        "questions": []
       },
       {
         "url": "https://earlyimpactlearning.com/15-balloon-games-for-toddlers/",
-        "words": 1130,
+        "words": 1152,
         "exact": 0,
         "per1000": 0,
         "title": 0,
@@ -1114,11 +2225,30 @@
           "balloon games for kids": 0,
           "keep the balloon up": 0,
           "balloon game": 0
-        }
+        },
+        "headings": [
+          "1. Chasing Balloons In Light Wind",
+          "2.Hit Balloon And Say ‘Thank You’",
+          "3. DIY Balloon Drop",
+          "4. Carry Balloon On A Plate",
+          "5. Throwing Balloons",
+          "6. Whacking Multiple Balloons",
+          "7. Throwing In Pairs",
+          "8.Putting In A Basket",
+          "9.Rubbing Balloon On Hair",
+          "10.Pass Balloon Around A Circle",
+          "11. Hot Potato Balloon",
+          "12. Balloons On A String",
+          "13. Balloons On A Stretchy String",
+          "14. Balloon Tennis",
+          "15. Lying In Balloons",
+          "Summing Up"
+        ],
+        "questions": []
       }
     ],
     "median": {
-      "words": 1130,
+      "words": 1152,
       "per1000": 0,
       "headsExact": 0,
       "first120": 0
@@ -1135,22 +2265,60 @@
     "rows": [
       {
         "url": "https://kidtivitylab.com/blog/innovative-fun-learning-games-for-4-year-olds/",
-        "words": 1905,
-        "exact": 1,
-        "per1000": 0.5,
+        "words": 2031,
+        "exact": 6,
+        "per1000": 3,
         "title": 1,
         "h1": 1,
-        "h1Text": "12 Fun Learning Games for 4-Year-Olds (No Worksheets)",
-        "heads": "1 of 28",
-        "headsExact": 1,
-        "first120": 1,
-        "faq": "0 of 4",
+        "h1Text": "12 Learning Games for 4-Year-Olds (No Worksheets)",
+        "heads": "4 of 29",
+        "headsExact": 3,
+        "first120": 4,
+        "faq": "2 of 5",
         "variants": {
-          "learning games for 4 year olds": 1,
-          "4 year old games": 0,
-          "educational games for 4 year olds": 0,
+          "learning games for 4 year olds": 3,
+          "4 year old games": 1,
+          "educational games for 4 year olds": 1,
           "games for 4 year old": 0
-        }
+        },
+        "headings": [
+          "What 4-year-olds are learning",
+          "12 learning games for 4-year-olds",
+          "1. I Spy: Colors Edition",
+          "2. Muffin Tin Color Sort",
+          "3. Story Chain",
+          "4. Mystery Stocking",
+          "5. Picture Clue Treasure Hunt",
+          "6. Shape Jump",
+          "7. Guess the Sound",
+          "8. Teddy Bear Check-Up",
+          "9. Hide and Seek",
+          "10. Feed the Monsters",
+          "11. Draw-a-Person Game",
+          "12. Pretend Store",
+          "How to keep these 4-year-old games playful",
+          "Looking ahead to 5",
+          "Common questions",
+          "What are good learning games for 4-year-olds?",
+          "What should a 4-year-old be learning?",
+          "How long should a 4-year-old focus on a game?",
+          "Are educational games for 4-year-olds better than worksheets?",
+          "What games help a 4-year-old get ready for kindergarten?",
+          "Activities to try",
+          "I Spy: Colors Edition",
+          "Story Chain",
+          "Mystery Stocking",
+          "Picture Clue Treasure Hunt",
+          "Teddy Bear Check-Up",
+          "Sources"
+        ],
+        "questions": [
+          "What are good learning games for 4-year-olds?",
+          "What should a 4-year-old be learning?",
+          "How long should a 4-year-old focus on a game?",
+          "Are educational games for 4-year-olds better than worksheets?",
+          "What games help a 4-year-old get ready for kindergarten?"
+        ]
       },
       {
         "url": "https://www.thefamilygamers.com/top-games-4-years/",
@@ -1169,7 +2337,23 @@
           "4 year old games": 0,
           "educational games for 4 year olds": 0,
           "games for 4 year old": 0
-        }
+        },
+        "headings": [
+          "Top Ten Games for Four Year Olds",
+          "1. My First Castle Panic",
+          "2. Octo Grabbo",
+          "3. Monza",
+          "4. Dragomino",
+          "5. Dragon’s Breath",
+          "6. Suspend Junior",
+          "7. Tangram Adventure",
+          "8. Stampfarm",
+          "9. Gnomes at Night",
+          "10. Gobblet Gobblers",
+          "But Wait! – Unexpected Games",
+          "Discover more from The Family Gamers"
+        ],
+        "questions": []
       },
       {
         "url": "https://uwcf.org/15-games-to-play-at-home-with-kids-ages-3-5/",
@@ -1188,7 +2372,11 @@
           "4 year old games": 0,
           "educational games for 4 year olds": 0,
           "games for 4 year old": 0
-        }
+        },
+        "headings": [
+          "Keep young kids engaged while they are at home"
+        ],
+        "questions": []
       },
       {
         "url": "https://keiki.app/learning-games-for-kids/4yo",
@@ -1207,11 +2395,357 @@
           "4 year old games": 0,
           "educational games for 4 year olds": 0,
           "games for 4 year old": 0
-        }
+        },
+        "headings": [],
+        "questions": []
       }
     ],
     "median": {
       "words": 828,
+      "per1000": 0,
+      "headsExact": 0,
+      "first120": 0
+    }
+  },
+  "home": {
+    "keyword": "fun activities for kids at home",
+    "variants": [
+      "fun activities for kids",
+      "activities for kids at home",
+      "things to do with kids at home",
+      "activities to do with kids",
+      "kids activities by age"
+    ],
+    "rows": [
+      {
+        "url": "https://kidtivitylab.com/",
+        "words": 442,
+        "exact": 0,
+        "per1000": 0,
+        "title": 0,
+        "h1": 0,
+        "h1Text": "Find something fun to do together",
+        "heads": "0 of 13",
+        "headsExact": 0,
+        "first120": 0,
+        "faq": "0 of 1",
+        "variants": {
+          "fun activities for kids": 0,
+          "activities for kids at home": 0,
+          "things to do with kids at home": 0,
+          "activities to do with kids": 0,
+          "kids activities by age": 0
+        },
+        "headings": [
+          "What works for today?",
+          "Ideas for today",
+          "Activities by age",
+          "Browse by what today looks like",
+          "Popular activities to start with",
+          "Tape Toy Rescue",
+          "Freeze Dance",
+          "Rice Sensory Bin",
+          "Picture Clue Treasure Hunt",
+          "Sleeping Lions",
+          "No-Mess Paint Bag",
+          "Five Things",
+          "Blanket Fort Reading Den"
+        ],
+        "questions": [
+          "What works for today?"
+        ]
+      },
+      {
+        "url": "https://withheidijoy.com/blog/50-ideas-to-do-with-kids",
+        "words": 1128,
+        "exact": 0,
+        "per1000": 0,
+        "title": 0,
+        "h1": 0,
+        "h1Text": "50 Activity Ideas for Kids",
+        "heads": "0 of 4",
+        "headsExact": 0,
+        "first120": 0,
+        "faq": "0 of 0",
+        "variants": {
+          "fun activities for kids": 0,
+          "activities for kids at home": 0,
+          "things to do with kids at home": 0,
+          "activities to do with kids": 0,
+          "kids activities by age": 0
+        },
+        "headings": [
+          "Activity Ideas for Kids:",
+          "We're halfway through...",
+          "How to Draw a Deer: Watercolor Deer Tutorial",
+          "Spruce up Your Outdoors: 5 Simple & Easy Outdoor Makeover Tips"
+        ],
+        "questions": []
+      },
+      {
+        "url": "https://technosapiens.substack.com/p/102-screen-free-activities-for-kids",
+        "words": 3955,
+        "exact": 0,
+        "per1000": 0,
+        "title": 0,
+        "h1": 0,
+        "h1Text": "",
+        "heads": "0 of 10",
+        "headsExact": 0,
+        "first120": 0,
+        "faq": "0 of 0",
+        "variants": {
+          "fun activities for kids": 0,
+          "activities for kids at home": 0,
+          "things to do with kids at home": 0,
+          "activities to do with kids": 0,
+          "kids activities by age": 0
+        },
+        "headings": [
+          "The ultimate list of easy ideas for kids and their (tired) parents",
+          "A few reminders",
+          "Outdoor activities",
+          "Activities that double as chores",
+          "At-home activities (higher energy)",
+          "At-home activities (lower energy)",
+          "Places to go (paid)",
+          "Places to go (free)",
+          "Support Techno Sapiens!",
+          "A quick survey"
+        ],
+        "questions": []
+      },
+      {
+        "url": "https://helpclubformoms.com/99-activities-to-do-at-home-with-your-kids/",
+        "words": 2018,
+        "exact": 0,
+        "per1000": 0,
+        "title": 0,
+        "h1": 0,
+        "h1Text": "Help Club for Moms",
+        "heads": "0 of 99",
+        "headsExact": 0,
+        "first120": 0,
+        "faq": "0 of 0",
+        "variants": {
+          "fun activities for kids": 0,
+          "activities for kids at home": 0,
+          "things to do with kids at home": 0,
+          "activities to do with kids": 0,
+          "kids activities by age": 0
+        },
+        "headings": [
+          "Make volcanoes",
+          "2. Build a fort",
+          "3. Play with cheerios",
+          "4. Balloon games",
+          "5. Have a “What’s in the Box?” challenge:",
+          "6. Play hide and seek",
+          "7. Create an obstacle course",
+          "8. Create your own flip books",
+          "9. Listen to a new audiobook",
+          "10. Have a movie night",
+          "11. Make slime or kinetic sand",
+          "12. Set up a pretend restaurant or grocery store",
+          "13. Learn a new board game together",
+          "14. Help your kids make a stop motion movie on the iPad",
+          "15. Take a popsicle bath",
+          "16. Have your kids count the money in their piggy banks",
+          "17. Go sledding",
+          "18. Build a Lego or Megablock castle",
+          "19. Have thirty minutes of quiet reading time",
+          "20. Have your kids write letters to their friends and mail them",
+          "21. Facetime family and friends",
+          "22. String fruit loops and make necklaces",
+          "23. Make play doh",
+          "24. Make letters and numbers on a cookie sheet with shaving cream",
+          "25. Turn boxes into arcade games",
+          "26. Have your kids create an animal hospital with their stuffed animals",
+          "27. Start a puzzle",
+          "28. Teach them a new life skill or work on manners",
+          "29. Play “I Spy”",
+          "30. Learn a new card game",
+          "My kids love UNO and Rat-a-tat cat",
+          "31.Dino Dig",
+          "32. Eat a meal on the floor and call it a “picnic”",
+          "33. Blow bubbles",
+          "34. Play Charades or download the Heads Up app",
+          "35. Make a bird feeder",
+          "36. Start building your summer bucket list",
+          "37. Set 3 goals with your kids for this year",
+          "38. Create a time capsule",
+          "39. Find a new musical artist and listen to their albums",
+          "40. Play paper football",
+          "41. Create a favorite family recipe book",
+          "42. Create a masterpiece!",
+          "43. Skittles experiment",
+          "44. Exercise together",
+          "45. Bundle up and take a winter walk",
+          "46. Use paper towel or toilet paper tubes for a ball maze",
+          "48. Add Shaving cream and food coloring to a zip lock baggie",
+          "49.Create challenges with ping pong balls and cups",
+          "5o. Use Pinterest ideas or YouTube videos to learn how to draw",
+          "51. Sticker art",
+          "52. Read a book together",
+          "53. Make a book/write a story",
+          "54. Cook together",
+          "55. Create FingerPrint Art",
+          "56. Clean together",
+          "57. Make Friendship bracelets",
+          "58. Don’t Eat Pete Game",
+          "59. Memorize a verse together.",
+          "60. Have a unique conversation"
+        ],
+        "questions": []
+      },
+      {
+        "url": "https://www.happystartsathome.com/24-activities-you-can-do-with-your-kids/",
+        "words": 1775,
+        "exact": 0,
+        "per1000": 0,
+        "title": 0,
+        "h1": 0,
+        "h1Text": "24 stay-at-home activities you can do with your kids",
+        "heads": "0 of 6",
+        "headsExact": 0,
+        "first120": 0,
+        "faq": "0 of 1",
+        "variants": {
+          "fun activities for kids": 0,
+          "activities for kids at home": 0,
+          "things to do with kids at home": 0,
+          "activities to do with kids": 0,
+          "kids activities by age": 0
+        },
+        "headings": [
+          "Explore Categories",
+          "Good-bye Seattle, hello Paris!",
+          "House Lessons shares wisdom about home renovation",
+          "With prices going up up up, what does it mean to be a “non-luxury” design firm?",
+          "Get 10 tips for a happier home!",
+          "Pin It on Pinterest"
+        ],
+        "questions": [
+          "With prices going up up up, what does it mean to be a “non-luxury” design firm?"
+        ]
+      },
+      {
+        "url": "https://familyeguide.com/boredom-busters-110-fun-at-home-activities-for-families-kids-2/",
+        "words": 669,
+        "exact": 0,
+        "per1000": 0,
+        "title": 0,
+        "h1": 0,
+        "h1Text": "Boredom Busters: 110 Fun At-Home Activities for Families & Kids",
+        "heads": "0 of 6",
+        "headsExact": 0,
+        "first120": 0,
+        "faq": "0 of 1",
+        "variants": {
+          "fun activities for kids": 0,
+          "activities for kids at home": 0,
+          "things to do with kids at home": 0,
+          "activities to do with kids": 0,
+          "kids activities by age": 0
+        },
+        "headings": [
+          "Looking for more fun events and activities?",
+          "Family eGuide",
+          "Read More",
+          "Hanukkah Events in DFW for Families in 2026",
+          "Guide to the Best DFW Spas and Wellness Retreats",
+          "Kwanzaa Events in DFW for Families in 2026"
+        ],
+        "questions": [
+          "Looking for more fun events and activities?"
+        ]
+      },
+      {
+        "url": "https://indyschild.com/70-things-to-do-with-kids-now-that-were-all-stuck-at-home/",
+        "words": 4582,
+        "exact": 0,
+        "per1000": 0,
+        "title": 0,
+        "h1": 0,
+        "h1Text": "100+ Fun Things to Do With Kids at Home (All Ages)",
+        "heads": "3 of 26",
+        "headsExact": 0,
+        "first120": 0,
+        "faq": "1 of 9",
+        "variants": {
+          "fun activities for kids": 0,
+          "activities for kids at home": 2,
+          "things to do with kids at home": 7,
+          "activities to do with kids": 0,
+          "kids activities by age": 0
+        },
+        "headings": [
+          "Quick Navigation",
+          "New This Month: 12 Holiday and Winter Break Activities to Do at Home",
+          "Quick Picks for Busy Parents",
+          "100 Things to Do With Kids at Home",
+          "20 Things to Do at Home With a Toddler",
+          "How to Match Activities to Your Child’s Age",
+          "Frequently Asked Questions About Things to Do With Kids at Home",
+          "What can kids do at home when they are bored?",
+          "What are some free things to do with kids at home?",
+          "What can kids do at home without screens?",
+          "What are good rainy day or snow day activities for kids?",
+          "How do I keep a toddler entertained at home?",
+          "How do I keep siblings of different ages busy at the same time?",
+          "Keep the Fun Going",
+          "Ready to Get Out of the House?",
+          "About the Author:",
+          "More Round-Ups",
+          "11 Best Holiday Train Rides in Indiana (2026)",
+          "13 Local Toy Stores in Indianapolis, From LEGO to Vintage Toys",
+          "Indiana Christmas Trains That Still Have Tickets (2026)",
+          "The 10 Best Spots for Hot Chocolate in Indianapolis (2026-27)",
+          "31 Experience Gifts for Kids in Indianapolis: Shows, Memberships, Classes and Camps (2026)",
+          "101 Things to Do in Indianapolis with Kids",
+          "Where to See Santa and Get Pictures Around Indianapolis in 2026",
+          "9 Indoor Waterpark Resorts Within About 4 Hours of Indianapolis",
+          "Comments"
+        ],
+        "questions": [
+          "What can kids do at home when they are bored?",
+          "What are some free things to do with kids at home?",
+          "What can kids do at home without screens?",
+          "What are good rainy day or snow day activities for kids?",
+          "How do I keep a toddler entertained at home?",
+          "How do I keep siblings of different ages busy at the same time?",
+          "Ready to Get Out of the House?",
+          "Is the weather nice?",
+          "Have a fun idea to add?"
+        ]
+      },
+      {
+        "url": "https://ecec.ucmerced.edu/activities",
+        "words": 14675,
+        "exact": 0,
+        "per1000": 0,
+        "title": 0,
+        "h1": 0,
+        "h1Text": "Fun, Engaging Activities to Keep Children Busy at Home",
+        "heads": "0 of 0",
+        "headsExact": 0,
+        "first120": 0,
+        "faq": "0 of 1",
+        "variants": {
+          "fun activities for kids": 0,
+          "activities for kids at home": 0,
+          "things to do with kids at home": 0,
+          "activities to do with kids": 0,
+          "kids activities by age": 0
+        },
+        "headings": [],
+        "questions": [
+          "Will It Melt?"
+        ]
+      }
+    ],
+    "median": {
+      "words": 2018,
       "per1000": 0,
       "headsExact": 0,
       "first120": 0

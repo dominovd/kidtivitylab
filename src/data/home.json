@@ -1,29 +1,54 @@
 {
-  "metaTitle": "Kidtivity Lab — Fun Activities & Games for Kids by Age",
-  "metaDescription": "Find something fun to do together. Pick your child’s age and a few details — get a practical activity you can start right now. Ages 1–10, most need zero prep.",
+  "metaTitle": "Fun Activities for Kids at Home: {count} Ideas by Age — Kidtivity Lab",
+  "metaDescription": "Fun activities for kids at home, sorted by age from 1 to 10. Pick an age and a few details, then start a simple idea today. Most set up in minutes.",
   "tagline": "Simple ideas. Big moments.",
-  "h1": "Find something fun to do together",
-  "sub": "Choose your child’s age and a few details. Get an activity you can start right now.",
+  "h1": "Fun Activities for Kids at Home",
+  "sub": "Looking for things to do with kids at home? Pick an age from 1 to 10 and a few details in the finder below, and get an idea you can start right now.",
   "ageKicker": "Pick an age",
-  "ageHeading": "Activities by age",
-  "ageIntro": "Every idea is tagged with the ages it suits.",
+  "ageHeading": "Fun activities for kids by age",
+  "ageIntro": "Every idea is tagged with the ages it suits, so you can find fun activities for kids at home without guessing.",
   "ages": {
     "baby": "",
-    "1-year-olds": "",
-    "2-year-olds": "",
-    "3-year-olds": "",
-    "4-year-olds": "",
-    "5-year-olds": "",
-    "6-7-year-olds": "",
-    "8-10-year-olds": ""
+    "1-year-olds": "Pull, fill, and peek. Try Laundry Basket Pull or No-Mess Paint Bag.",
+    "2-year-olds": "Sorting and rescue games. Try Tape Toy Rescue or Muffin Tin Color Sort.",
+    "3-year-olds": "Pretend play and water play. Try Painter's Tape Road or Pipe Cleaner Fishing.",
+    "4-year-olds": "Big movement and color hunts. Try Animal Walk Race or I Spy: Colors Edition.",
+    "5-year-olds": "Games with rules and rhymes. Try Musical Cushions or Rhyme Match Basket.",
+    "6-7-year-olds": "Rule games and word games. Try Four Corners or Five Things.",
+    "8-10-year-olds": "Strategy and performance. Try Charades for Kids or Story Chain."
   },
   "situationsKicker": "Start with the moment",
-  "situationsHeading": "Browse by what today looks like",
+  "situationsHeading": "Things to do with kids at home for the kind of day you have",
   "situationsIntro": "Ideas for rainy afternoons, restless energy, quiet time, and everything in between.",
   "popularKicker": "Parent favorites",
-  "popularHeading": "Popular activities to start with",
-  "popularIntro": "A few reliable hits across ages — tap any card for the full step-by-step.",
+  "popularHeading": "Popular activities to do with kids",
+  "popularIntro": "A few reliable hits across ages. Tap any card for the full step-by-step.",
   "faqKicker": "Good to know",
-  "faqHeading": "Frequently asked questions",
-  "faqs": []
+  "faqHeading": "Fun activities for kids at home: common questions",
+  "faqs": [
+    {
+      "question": "What are fun activities for kids at home?",
+      "answer": "Simple play ideas you can set up with things you already have, like Tape Toy Rescue, Freeze Dance, or Rice Sensory Bin. Each one lists ages, time, materials, and steps, so you know what you need before you start. Most take 10 minutes or less to set up."
+    },
+    {
+      "question": "What can we do with no prep or supplies?",
+      "answer": "Try games that use only your bodies and voices, like Follow the Leader, Sleeping Lions, or Hum That Tune. They need no materials and no setup. The finder at the top of this page can also filter by what you have on hand."
+    },
+    {
+      "question": "How are activities for kids matched by age?",
+      "answer": "Every activity is tagged with the ages it suits, from 1 to 10. You can browse by age or use the finder to add the kind of day you are having. If an idea fits more than one age, it shows up in each age hub."
+    },
+    {
+      "question": "What are good indoor activities for kids on a rainy day?",
+      "answer": "Indoor ideas include Blanket Fort Reading Den, Musical Cushions, and Picture Clue Treasure Hunt. The rainy day page collects more of them in one place. Clear a little floor space and pick one to start."
+    },
+    {
+      "question": "Do you have screen-free things to do with kids at home?",
+      "answer": "Yes. Every activity on the site is screen-free play, from sensory bins to active games. The learning games for ages 5 to 8 are a separate, optional screen activity with no ads."
+    },
+    {
+      "question": "Is everything on Kidtivity Lab free?",
+      "answer": "Yes. All activities, the finder, and the free printables are free, with no account and no subscription. The learning games for ages 5 to 8 are also free and have no ads."
+    }
+  ]
 }
