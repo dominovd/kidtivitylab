@@ -1,0 +1,498 @@
+{
+  "age-6-7": {
+    "kind": "editorial",
+    "const": "AGE_EDITORIAL",
+    "key": "6-7-year-olds",
+    "keyword": "activities for 6 year olds",
+    "variants": [
+      "activities for 7 year olds",
+      "activities for 6 and 7 year olds",
+      "games for 6 year olds",
+      "things to do with a 6 year old"
+    ],
+    "fixed": {
+      "h1": "Activities for 6 and 7 Year Olds",
+      "metaTitle": "Fun Activities for 6 and 7 Year Olds: {count} Ideas — Kidtivity Lab"
+    },
+    "targets": "keyword 4-6 times in the editorial text, 'activities for 7 year olds' 2-3 times, 3-4 headings with keyword or variant, 3-4 FAQ with keyword or variant",
+    "tasks": [
+      "Rewrite the editorial object for this page. Keep the TypeScript shape (keys from ListingEditorial). Return ONE object literal only, starting with { and ending with }.",
+      "Set h1 and metaTitle exactly as given in 'fixed'.",
+      "Write intro: 2-3 sentences, keyword exactly once in the first sentence and a variant in the second. Concrete, parent-to-parent, no fluff.",
+      "metaDescription: 140-155 characters, keyword once, may use {count}.",
+      "quickPicksHeading, allActivitiesHeading, guideHeading, faqHeading: 3-4 of them carry the keyword or a variant, read naturally.",
+      "quickPicks: 3 items, activityId only from the allowed list, reason one or two sentences.",
+      "guideTips: 3-4 tips, concrete, no keyword stuffing.",
+      "faqs: 5-6 questions, 3-4 of them phrased like searches with the keyword or a variant. Answers 2-4 sentences, facts only from facts.md and the page data.",
+      "Do not use the em dash or en dash as punctuation (use commas, colons, periods). Ranges as '6 to 7' or '6-7'.",
+      "Add one FAQ on how much active play kids this age need, with the CDC fact for ages 6-17 (60 minutes a day, 3 days of vigorous, muscle and bone activity). Add a moreLinks list with 2 items: /learn/ (learning games for ages 5 to 8, no ads) and /themes/active-games/.",
+      "Do not invent CDC milestones for ages 6 or 7."
+    ],
+    "allowed": [
+      "animal-mashup",
+      "animal-walk-race",
+      "animal-yoga",
+      "balloon-keep-up",
+      "blanket-fort-reading-den",
+      "broomstick-rescue-flight",
+      "button-snake",
+      "calm-down-sensory-bottle",
+      "charades-for-kids",
+      "dress-up-relay",
+      "five-things",
+      "fizzy-pumpkin-potions",
+      "follow-the-leader",
+      "four-corners",
+      "freeze-dance",
+      "guess-the-sound",
+      "hide-and-seek",
+      "homemade-board-game",
+      "hopscotch-number-hop",
+      "hot-and-cold",
+      "hum-that-tune",
+      "license-plate-alphabet",
+      "masking-tape-shape-jump",
+      "musical-cushions",
+      "mystery-stocking",
+      "name-puzzle",
+      "nature-scavenger-hunt",
+      "nature-tape-frame",
+      "pass-the-parcel",
+      "picture-clue-treasure-hunt",
+      "picture-memory-match",
+      "play-dough-spiders",
+      "pumpkin-hammering",
+      "rhyme-match-basket",
+      "rhyme-or-not-hop",
+      "roll-and-build-tower",
+      "salt-tray-writing",
+      "santa-says",
+      "shadow-puppet-theater",
+      "sidewalk-chalk-obstacle-course",
+      "sink-or-float",
+      "sleeping-lions",
+      "sock-match-sort",
+      "sock-snowball-toss",
+      "sponge-paint-christmas-tree",
+      "story-chain",
+      "syllable-clap-names",
+      "teddy-bear-checkup",
+      "walk-this-way"
+    ]
+  },
+  "age-8-10": {
+    "kind": "editorial",
+    "const": "AGE_EDITORIAL",
+    "key": "8-10-year-olds",
+    "keyword": "activities for 10 year olds",
+    "variants": [
+      "activities for 8 year olds",
+      "activities for 9 year olds",
+      "activities for 8 to 10 year olds",
+      "things to do with a 10 year old"
+    ],
+    "fixed": {
+      "h1": "Activities for 8, 9 and 10 Year Olds",
+      "metaTitle": "Activities for 8 to 10 Year Olds: {count} Fun Ideas — Kidtivity Lab"
+    },
+    "targets": "keyword 3-5 times, each of 'activities for 8 year olds' and 'activities for 9 year olds' 1-2 times, 3-4 headings with keyword or variant, 3-4 FAQ with keyword or variant",
+    "tasks": [
+      "Rewrite the editorial object for this page. Keep the TypeScript shape (keys from ListingEditorial). Return ONE object literal only, starting with { and ending with }.",
+      "Set h1 and metaTitle exactly as given in 'fixed'.",
+      "Write intro: 2-3 sentences, keyword exactly once in the first sentence and a variant in the second. Concrete, parent-to-parent, no fluff.",
+      "metaDescription: 140-155 characters, keyword once, may use {count}.",
+      "quickPicksHeading, allActivitiesHeading, guideHeading, faqHeading: 3-4 of them carry the keyword or a variant, read naturally.",
+      "quickPicks: 3 items, activityId only from the allowed list, reason one or two sentences.",
+      "guideTips: 3-4 tips, concrete, no keyword stuffing.",
+      "faqs: 5-6 questions, 3-4 of them phrased like searches with the keyword or a variant. Answers 2-4 sentences, facts only from facts.md and the page data.",
+      "Do not use the em dash or en dash as punctuation (use commas, colons, periods). Ranges as '6 to 7' or '6-7'.",
+      "Add one FAQ with the CDC 60-minutes-a-day fact for ages 6-17. Add moreLinks: /learn/ (ages 5 to 8, so for 8-year-olds only) and /themes/active-games/.",
+      "Do not invent milestones for ages 8 to 10."
+    ],
+    "allowed": [
+      "animal-mashup",
+      "animal-yoga",
+      "balloon-keep-up",
+      "blanket-fort-reading-den",
+      "charades-for-kids",
+      "dress-up-relay",
+      "five-things",
+      "fizzy-pumpkin-potions",
+      "four-corners",
+      "freeze-dance",
+      "guess-the-sound",
+      "hide-and-seek",
+      "homemade-board-game",
+      "hopscotch-number-hop",
+      "hot-and-cold",
+      "hum-that-tune",
+      "license-plate-alphabet",
+      "musical-cushions",
+      "nature-scavenger-hunt",
+      "nature-tape-frame",
+      "pass-the-parcel",
+      "picture-clue-treasure-hunt",
+      "picture-memory-match",
+      "rhyme-or-not-hop",
+      "santa-says",
+      "shadow-puppet-theater",
+      "sidewalk-chalk-obstacle-course",
+      "sink-or-float",
+      "sleeping-lions",
+      "sock-snowball-toss",
+      "story-chain",
+      "walk-this-way"
+    ]
+  },
+  "age-4": {
+    "kind": "editorial",
+    "const": "AGE_EDITORIAL",
+    "key": "4-year-olds",
+    "keyword": "activities for 4 year olds",
+    "variants": [
+      "4 year old activities",
+      "things to do with a 4 year old",
+      "games for 4 year olds",
+      "preschool activities"
+    ],
+    "fixed": {
+      "h1": "Activities for 4 Year Olds",
+      "metaTitle": "{count} Activities for 4 Year Olds: Easy Screen-Free Ideas — Kidtivity Lab"
+    },
+    "targets": "keyword 5-7 times, variants 4-6 in total, 4 headings with keyword or variant, 3-4 FAQ with keyword or variant",
+    "tasks": [
+      "Rewrite the editorial object for this page. Keep the TypeScript shape (keys from ListingEditorial). Return ONE object literal only, starting with { and ending with }.",
+      "Set h1 and metaTitle exactly as given in 'fixed'.",
+      "Write intro: 2-3 sentences, keyword exactly once in the first sentence and a variant in the second. Concrete, parent-to-parent, no fluff.",
+      "metaDescription: 140-155 characters, keyword once, may use {count}.",
+      "quickPicksHeading, allActivitiesHeading, guideHeading, faqHeading: 3-4 of them carry the keyword or a variant, read naturally.",
+      "quickPicks: 3 items, activityId only from the allowed list, reason one or two sentences.",
+      "guideTips: 3-4 tips, concrete, no keyword stuffing.",
+      "faqs: 5-6 questions, 3-4 of them phrased like searches with the keyword or a variant. Answers 2-4 sentences, facts only from facts.md and the page data.",
+      "Do not use the em dash or en dash as punctuation (use commas, colons, periods). Ranges as '6 to 7' or '6-7'.",
+      "Add 'milestones' like the 5-year-olds entry: kicker, heading with the keyword or a variant, intro, source {label:'CDC: Milestones by 4 Years', url:'https://www.cdc.gov/act-early/milestones/4-years.html'}, note about 75% and talking to a pediatrician, 6-8 items {area, milestone (CDC wording from facts.md), activityIds from the allowed list that practice it}.",
+      "Add moreLinks: /blog/innovative-fun-learning-games-for-4-year-olds/ (12 learning games for 4-year-olds), /age/5-year-olds/.",
+      "Add one FAQ on active play for ages 3-5 (CDC: active throughout the day)."
+    ],
+    "allowed": [
+      "animal-mashup",
+      "animal-walk-race",
+      "animal-yoga",
+      "balloon-keep-up",
+      "blanket-fort-reading-den",
+      "broomstick-rescue-flight",
+      "button-snake",
+      "calm-down-sensory-bottle",
+      "christmas-sensory-bin",
+      "christmas-tree-ball-sort",
+      "corn-husking-station",
+      "dress-up-relay",
+      "fall-flower-arranging",
+      "feed-the-monsters",
+      "five-things",
+      "fizzy-pumpkin-potions",
+      "follow-the-leader",
+      "four-corners",
+      "freeze-dance",
+      "guess-the-sound",
+      "hide-and-seek",
+      "homemade-board-game",
+      "hopscotch-number-hop",
+      "hot-and-cold",
+      "hum-that-tune",
+      "i-spy-colors",
+      "kitchen-band-parade",
+      "masking-tape-shape-jump",
+      "muffin-tin-color-sort",
+      "musical-cushions",
+      "mystery-stocking",
+      "name-puzzle",
+      "nature-scavenger-hunt",
+      "nature-tape-frame",
+      "outdoor-pouring-station",
+      "painters-tape-road",
+      "pass-the-parcel",
+      "picture-clue-treasure-hunt",
+      "picture-memory-match",
+      "pipe-cleaner-fishing",
+      "play-dough-spiders",
+      "pumpkin-hammering",
+      "pumpkin-wash-station",
+      "rainbow-ice-rescue",
+      "rhyme-match-basket",
+      "rhyme-or-not-hop",
+      "rice-sensory-bin",
+      "roll-and-build-tower",
+      "salt-tray-writing",
+      "santa-says",
+      "shadow-puppet-theater",
+      "shaving-cream-play",
+      "sidewalk-chalk-obstacle-course",
+      "sink-or-float",
+      "sleeping-lions",
+      "snowman-bottle-fill",
+      "sock-match-sort",
+      "sock-snowball-toss",
+      "sponge-paint-christmas-tree",
+      "sponge-water-transfer",
+      "story-chain",
+      "syllable-clap-names",
+      "teddy-bear-checkup",
+      "walk-this-way",
+      "water-painting"
+    ]
+  },
+  "quiet-time": {
+    "kind": "editorial",
+    "const": "SITUATION_EDITORIAL",
+    "key": "quiet-time",
+    "keyword": "quiet time activities",
+    "variants": [
+      "quiet activities for kids",
+      "quiet time activities for kids",
+      "quiet time activities for preschoolers",
+      "quiet time basket"
+    ],
+    "fixed": {
+      "h1": "Quiet Time Activities for Kids",
+      "metaTitle": "{count} Quiet Time Activities for Kids — Kidtivity Lab"
+    },
+    "targets": "keyword 5-7 times, variants 4-6, 4 headings with keyword or variant, 3-4 FAQ with keyword or variant",
+    "tasks": [
+      "Rewrite the editorial object for this page. Keep the TypeScript shape (keys from ListingEditorial). Return ONE object literal only, starting with { and ending with }.",
+      "Set h1 and metaTitle exactly as given in 'fixed'.",
+      "Write intro: 2-3 sentences, keyword exactly once in the first sentence and a variant in the second. Concrete, parent-to-parent, no fluff.",
+      "metaDescription: 140-155 characters, keyword once, may use {count}.",
+      "quickPicksHeading, allActivitiesHeading, guideHeading, faqHeading: 3-4 of them carry the keyword or a variant, read naturally.",
+      "quickPicks: 3 items, activityId only from the allowed list, reason one or two sentences.",
+      "guideTips: 3-4 tips, concrete, no keyword stuffing.",
+      "faqs: 5-6 questions, 3-4 of them phrased like searches with the keyword or a variant. Answers 2-4 sentences, facts only from facts.md and the page data.",
+      "Do not use the em dash or en dash as punctuation (use commas, colons, periods). Ranges as '6 to 7' or '6-7'.",
+      "Cover these entities where natural: quiet time instead of a nap, a quiet time basket or bin rotated weekly, a visual timer or clock cue, starting short and extending, independent play, sensory trays. Name only activities from the allowed list."
+    ],
+    "allowed": [
+      "animal-yoga",
+      "blanket-fort-reading-den",
+      "bottle-cap-twist",
+      "button-snake",
+      "calm-down-sensory-bottle",
+      "christmas-sensory-bin",
+      "corn-husking-station",
+      "fall-flower-arranging",
+      "figurine-book-match",
+      "guess-the-sound",
+      "hum-that-tune",
+      "i-spy-colors",
+      "laundry-basket-pull",
+      "muffin-tin-color-sort",
+      "mystery-stocking",
+      "name-puzzle",
+      "no-mess-paint-bag",
+      "photo-flap-book",
+      "picture-memory-match",
+      "pipe-cleaner-fishing",
+      "pom-pom-whisk-rescue",
+      "posting-box",
+      "pumpkin-wash-station",
+      "rhyme-match-basket",
+      "rice-sensory-bin",
+      "roll-and-build-tower",
+      "salt-tray-writing",
+      "shadow-puppet-theater",
+      "sleeping-lions",
+      "snowman-bottle-fill",
+      "sock-match-sort",
+      "sponge-water-transfer",
+      "story-chain",
+      "syllable-clap-names",
+      "teddy-bear-checkup"
+    ]
+  },
+  "active-games": {
+    "kind": "editorial",
+    "const": "THEME_EDITORIAL",
+    "key": "active-games",
+    "keyword": "active games for kids",
+    "variants": [
+      "active games",
+      "indoor active games",
+      "active play",
+      "physical activities for kids"
+    ],
+    "fixed": {
+      "h1": "Active Games for Kids",
+      "metaTitle": "{count} Active Games for Kids, Indoors and Out — Kidtivity Lab"
+    },
+    "targets": "keyword 5-7 times, variants 4-6, 4 headings with keyword or variant, 3-4 FAQ with keyword or variant",
+    "tasks": [
+      "Rewrite the editorial object for this page. Keep the TypeScript shape (keys from ListingEditorial). Return ONE object literal only, starting with { and ending with }.",
+      "Set h1 and metaTitle exactly as given in 'fixed'.",
+      "Write intro: 2-3 sentences, keyword exactly once in the first sentence and a variant in the second. Concrete, parent-to-parent, no fluff.",
+      "metaDescription: 140-155 characters, keyword once, may use {count}.",
+      "quickPicksHeading, allActivitiesHeading, guideHeading, faqHeading: 3-4 of them carry the keyword or a variant, read naturally.",
+      "quickPicks: 3 items, activityId only from the allowed list, reason one or two sentences.",
+      "guideTips: 3-4 tips, concrete, no keyword stuffing.",
+      "faqs: 5-6 questions, 3-4 of them phrased like searches with the keyword or a variant. Answers 2-4 sentences, facts only from facts.md and the page data.",
+      "Do not use the em dash or en dash as punctuation (use commas, colons, periods). Ranges as '6 to 7' or '6-7'.",
+      "Add FAQs with the CDC facts for ages 3-5 and 6-17. Mention that some games need simple materials (tape, cushions, a balloon, chalk); never say 'no equipment'. Cover indoor vs outdoor, small spaces, games without elimination, cool-down."
+    ],
+    "allowed": [
+      "animal-mashup",
+      "animal-walk-race",
+      "animal-yoga",
+      "balloon-keep-up",
+      "broomstick-rescue-flight",
+      "dress-up-relay",
+      "follow-the-leader",
+      "four-corners",
+      "freeze-dance",
+      "hide-and-seek",
+      "hopscotch-number-hop",
+      "kitchen-band-parade",
+      "masking-tape-shape-jump",
+      "musical-cushions",
+      "nature-scavenger-hunt",
+      "rhyme-or-not-hop",
+      "santa-says",
+      "sidewalk-chalk-obstacle-course",
+      "sock-snowball-toss",
+      "walk-this-way"
+    ]
+  },
+  "blanket-fort": {
+    "kind": "activity",
+    "file": "src/content/activities/blanket-fort-reading-den.md",
+    "keyword": "blanket fort",
+    "variants": [
+      "how to make a blanket fort",
+      "blanket fort ideas",
+      "reading fort",
+      "reading nook"
+    ],
+    "fixed": {
+      "meta_title": "How to Make a Blanket Fort Reading Den",
+      "headings": {
+        "steps": "How to make a blanket fort",
+        "variations": "Blanket fort ideas",
+        "faq": "Blanket fort FAQ"
+      }
+    },
+    "targets": "keyword 8-11 times in the page text, 2 in hook + why_kids_love_it, variants 4-6 ('reading fort' or 'reading nook' at least twice)",
+    "tasks": [
+      "Return the full Markdown file: the same YAML frontmatter keys in the same order plus the new keys meta_title and headings, then the numbered steps. No code fences.",
+      "Keep facts unchanged: age_min, age_max, place, time_minutes, materials, materials_list, goals, involvement, situations, seasons, setup_minutes, cleanup_minutes, mess_level, energy_level, adult_help, image, image_alt, source_video, last_updated (set last_updated to 2026-12-05). Keep the number of steps and what each step does.",
+      "Rewrite hook (max 120 chars), why_kids_love_it, tips, before_you_start, learning_details, variations, common_problems, faqs and step wording to reach the keyword targets naturally.",
+      "Set meta_title and headings exactly as given in 'fixed'.",
+      "faqs: 4 questions (keep the existing ones' facts, rephrase), 2-3 of them phrased like searches with the keyword or a variant.",
+      "Facts only from facts.md and this file. Do not use the em dash or en dash as punctuation.",
+      "Add a variation for a fort without chairs (table, bed edge) and use clips or clothespins instead of heavy weights. Safety from facts.md."
+    ]
+  },
+  "hide-and-seek": {
+    "kind": "activity",
+    "file": "src/content/activities/hide-and-seek.md",
+    "keyword": "hide and seek",
+    "variants": [
+      "how to play hide and seek",
+      "hide and seek rules",
+      "hide and seek for kids",
+      "hide and go seek"
+    ],
+    "fixed": {
+      "meta_title": "How to Play Hide and Seek with Kids: Rules and Tips",
+      "headings": {
+        "steps": "How to play hide and seek",
+        "variations": "Hide and seek variations",
+        "faq": "Hide and seek FAQ"
+      }
+    },
+    "targets": "keyword 8-11 times, 2 in hook + why_kids_love_it, 'hide and seek rules' once, 'how to play hide and seek' once in text besides the heading",
+    "tasks": [
+      "Return the full Markdown file: the same YAML frontmatter keys in the same order plus the new keys meta_title and headings, then the numbered steps. No code fences.",
+      "Keep facts unchanged: age_min, age_max, place, time_minutes, materials, materials_list, goals, involvement, situations, seasons, setup_minutes, cleanup_minutes, mess_level, energy_level, adult_help, image, image_alt, source_video, last_updated (set last_updated to 2026-12-05). Keep the number of steps and what each step does.",
+      "Rewrite hook (max 120 chars), why_kids_love_it, tips, before_you_start, learning_details, variations, common_problems, faqs and step wording to reach the keyword targets naturally.",
+      "Set meta_title and headings exactly as given in 'fixed'.",
+      "faqs: 4 questions (keep the existing ones' facts, rephrase), 2-3 of them phrased like searches with the keyword or a variant.",
+      "Facts only from facts.md and this file. Do not use the em dash or en dash as punctuation.",
+      "Make the basic rules explicit (counting with eyes closed, 'ready or not', boundaries, what happens when found). Safety from facts.md."
+    ]
+  },
+  "freeze-dance": {
+    "kind": "activity",
+    "file": "src/content/activities/freeze-dance.md",
+    "keyword": "freeze dance",
+    "variants": [
+      "freeze dance game",
+      "how to play freeze dance",
+      "freeze dance for kids",
+      "freeze dance poses"
+    ],
+    "fixed": {
+      "meta_title": "Freeze Dance Game for Kids: How to Play",
+      "headings": {
+        "steps": "How to play freeze dance",
+        "variations": "Freeze dance ideas and poses",
+        "faq": "Freeze dance FAQ"
+      }
+    },
+    "targets": "keyword 5-7 times, 'freeze dance game' 2 times, 'freeze dance poses' once with 4-6 named poses",
+    "tasks": [
+      "Return the full Markdown file: the same YAML frontmatter keys in the same order plus the new keys meta_title and headings, then the numbered steps. No code fences.",
+      "Keep facts unchanged: age_min, age_max, place, time_minutes, materials, materials_list, goals, involvement, situations, seasons, setup_minutes, cleanup_minutes, mess_level, energy_level, adult_help, image, image_alt, source_video, last_updated (set last_updated to 2026-12-05). Keep the number of steps and what each step does.",
+      "Rewrite hook (max 120 chars), why_kids_love_it, tips, before_you_start, learning_details, variations, common_problems, faqs and step wording to reach the keyword targets naturally.",
+      "Set meta_title and headings exactly as given in 'fixed'.",
+      "faqs: 4 questions (keep the existing ones' facts, rephrase), 2-3 of them phrased like searches with the keyword or a variant.",
+      "Facts only from facts.md and this file. Do not use the em dash or en dash as punctuation.",
+      "Add a variation listing freeze poses (animal, superhero, letter shape, statue, tree)."
+    ]
+  },
+  "balloon-keep-up": {
+    "kind": "activity",
+    "file": "src/content/activities/balloon-keep-up.md",
+    "keyword": "balloon keep up",
+    "variants": [
+      "balloon keep up game",
+      "balloon games for kids",
+      "keep the balloon up",
+      "balloon game"
+    ],
+    "fixed": {
+      "meta_title": "Balloon Keep-Up Game for Kids: Rules and Ideas",
+      "headings": {
+        "steps": "How to play balloon keep up",
+        "variations": "More balloon games for kids",
+        "faq": "Balloon keep up FAQ"
+      }
+    },
+    "targets": "keyword 5-7 times (hyphenated 'Balloon Keep-Up' counts), 'balloon games for kids' 1-2 times",
+    "tasks": [
+      "Return the full Markdown file: the same YAML frontmatter keys in the same order plus the new keys meta_title and headings, then the numbered steps. No code fences.",
+      "Keep facts unchanged: age_min, age_max, place, time_minutes, materials, materials_list, goals, involvement, situations, seasons, setup_minutes, cleanup_minutes, mess_level, energy_level, adult_help, image, image_alt, source_video, last_updated (set last_updated to 2026-12-05). Keep the number of steps and what each step does.",
+      "Rewrite hook (max 120 chars), why_kids_love_it, tips, before_you_start, learning_details, variations, common_problems, faqs and step wording to reach the keyword targets naturally.",
+      "Set meta_title and headings exactly as given in 'fixed'.",
+      "faqs: 4 questions (keep the existing ones' facts, rephrase), 2-3 of them phrased like searches with the keyword or a variant.",
+      "Facts only from facts.md and this file. Do not use the em dash or en dash as punctuation.",
+      "Keep the balloon safety rule from facts.md in safety_note and one FAQ."
+    ]
+  },
+  "blog-games-4": {
+    "kind": "blog",
+    "file": "src/content/blog/innovative-fun-learning-games-for-4-year-olds.md",
+    "keyword": "games for 4 year olds",
+    "variants": [
+      "learning games for 4 year olds",
+      "4 year old games",
+      "educational games for 4 year olds",
+      "activities for 4 year olds"
+    ],
+    "fixed": {
+      "title": "12 Learning Games for 4 Year Olds (No Worksheets)"
+    },
+    "targets": "keyword 8-12 times in ~1900 words (hyphenated '4-year-olds' counts), 3-4 H2/H3 with keyword or variant, 2-3 of 4 FAQ questions with keyword or variant, 2 in the first 120 words",
+    "tasks": [
+      "Return the full Markdown file with frontmatter. Keep all frontmatter fields except title (set from 'fixed'), description (140-155 chars, keyword once) and lede (keyword once). Keep updated date absent, add updated: \"2026-12-05\".",
+      "Keep the 12 games, their order, links, images, table, sources and facts. Reword the intro, section headings and FAQ questions to reach the keyword targets.",
+      "Do not use the em dash or en dash as punctuation."
+    ]
+  }
+}

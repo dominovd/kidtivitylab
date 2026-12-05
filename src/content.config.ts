@@ -54,6 +54,20 @@ const activities = defineCollection({
         .array(z.object({ question: z.string(), answer: z.string() }))
         .default([]),
       last_updated: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+      /** Optional <title> override (without the site name). */
+      meta_title: z.string().max(60).optional(),
+      /** Optional H2 overrides for the fixed sections of the activity page. */
+      headings: z
+        .object({
+          steps: z.string(),
+          why: z.string(),
+          learning: z.string(),
+          variations: z.string(),
+          problems: z.string(),
+          faq: z.string(),
+        })
+        .partial()
+        .optional(),
       source_video: z
         .object({
           youtube_id: z.string().length(11),

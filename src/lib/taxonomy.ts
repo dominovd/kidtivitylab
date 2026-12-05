@@ -33,6 +33,8 @@ export interface Activity {
   common_problems: { problem: string; solution: string }[];
   faqs: { question: string; answer: string }[];
   last_updated?: string;
+  meta_title?: string;
+  headings?: Partial<Record<'steps' | 'why' | 'learning' | 'variations' | 'problems' | 'faq', string>>;
   source_video?: {
     youtube_id: string;
     title: string;

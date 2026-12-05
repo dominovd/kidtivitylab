@@ -1,4 +1,8 @@
 export interface ListingEditorial {
+  /** Overrides the page H1. */
+  h1?: string;
+  /** Overrides the <title>. `{count}` is replaced with the activity count. */
+  metaTitle?: string;
   intro?: string;
   quickPicks?: { label: string; activityId: string; reason: string }[];
   quickPicksHeading?: string;

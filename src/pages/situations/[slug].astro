@@ -90,8 +90,8 @@ const rainyDayFaqs = [
 ---
 
 <ListingPage
-  title={sit.title}
-  metaTitle={metaTitle}
+  title={editorial.h1 ?? sit.title}
+  metaTitle={editorial.metaTitle ? editorial.metaTitle.replace('{count}', String(activities.length)) : metaTitle}
   description={description}
   intro={editorial.intro ?? sit.intro}
   activities={activities}

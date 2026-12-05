@@ -25,8 +25,8 @@ const metaTitle = `${activities.length} ${theme.title} Ideas for Kids — Kidtiv
 ---
 
 <ListingPage
-  title={theme.title}
-  metaTitle={metaTitle}
+  title={editorial.h1 ?? theme.title}
+  metaTitle={editorial.metaTitle ? editorial.metaTitle.replace('{count}', String(activities.length)) : metaTitle}
   description={`${theme.intro} Practical ${theme.title.toLowerCase()} ideas organized by age.`}
   intro={editorial.intro ?? theme.intro}
   activities={activities}

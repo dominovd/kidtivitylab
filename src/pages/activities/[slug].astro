@@ -30,7 +30,8 @@ const related = all
   .slice(0, 3)
   .map((p) => p.x);
 
-const title = `${a.title} — Kidtivity Lab`;
+const title = `${a.meta_title ?? a.title} — Kidtivity Lab`;
+const hd = a.headings ?? {};
 const description = a.hook;
 const schemaSteps = entry.body
   .split('\n')
@@ -150,7 +151,7 @@ const pageSchema = videoSchema ? [howToSchema, videoSchema] : [howToSchema];
 
           <section class="lets-play flow">
             <p class="activity-kicker">Step by step</p>
-            <h2>Let’s play</h2>
+            <h2>{hd.steps ?? 'Let’s play'}</h2>
             <Content />
           </section>
 
@@ -219,7 +220,7 @@ const pageSchema = videoSchema ? [howToSchema, videoSchema] : [howToSchema];
           <div class="value-icon" aria-hidden="true">♥</div>
           <div>
             <p class="activity-kicker">The child’s-eye view</p>
-            <h2>Why kids love it</h2>
+            <h2>{hd.why ?? 'Why kids love it'}</h2>
             <p>{a.why_kids_love_it}</p>
           </div>
         </section>
@@ -229,7 +230,7 @@ const pageSchema = videoSchema ? [howToSchema, videoSchema] : [howToSchema];
         <section class="card learning">
           <div class="learning-heading">
             <p class="activity-kicker">Built into the fun</p>
-            <h2>What they’re learning</h2>
+            <h2>{hd.learning ?? 'What they’re learning'}</h2>
           </div>
           <div class="learning-grid">
             {a.learning_details.length > 0
@@ -255,7 +256,7 @@ const pageSchema = videoSchema ? [howToSchema, videoSchema] : [howToSchema];
       {a.variations.length > 0 && (
         <section class="activity-section">
           <p class="activity-kicker">Make it fit your child</p>
-          <h2>Ways to change the game</h2>
+          <h2>{hd.variations ?? 'Ways to change the game'}</h2>
           <div class="variation-grid">
             {a.variations.map((variation) => (
               <article class="card mini-card">
@@ -270,7 +271,7 @@ const pageSchema = videoSchema ? [howToSchema, videoSchema] : [howToSchema];
       {a.common_problems.length > 0 && (
         <section class="activity-section troubleshooting">
           <p class="activity-kicker">Real-life fixes</p>
-          <h2>If it’s not going to plan</h2>
+          <h2>{hd.problems ?? 'If it’s not going to plan'}</h2>
           <div class="problem-list">
             {a.common_problems.map((item) => (
               <div>
@@ -285,7 +286,7 @@ const pageSchema = videoSchema ? [howToSchema, videoSchema] : [howToSchema];
       {a.faqs.length > 0 && (
         <section class="activity-section faq">
           <p class="activity-kicker">Good to know</p>
-          <h2>Frequently asked questions</h2>
+          <h2>{hd.faq ?? 'Frequently asked questions'}</h2>
           <div class="faq-list">
             {a.faqs.map((item) => (
               <details>

@@ -41,8 +41,8 @@ const description = editorial.metaDescription
 ---
 
 <ListingPage
-  title={`Activities for ${group.title}`}
-  metaTitle={metaTitle}
+  title={editorial.h1 ?? `Activities for ${group.title}`}
+  metaTitle={editorial.metaTitle ? editorial.metaTitle.replace('{count}', String(activities.length)) : metaTitle}
   description={description}
   intro={editorial.intro ?? `Every idea below fits what ${group.title.toLowerCase()} can actually do — grabbing, sorting, big movements, first words, or full pretend worlds. Pick one and start in minutes.`}
   activities={activities}
